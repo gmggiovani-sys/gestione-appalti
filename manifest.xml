@@ -1,0 +1,226 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Gestione Appalti – add-in per Word (Mac, Windows, Word sul web).
+  I file del programma sono pubblicati su GitHub Pages: https://gmggiovani-sys.github.io/gestione-appalti/
+  Se cambi indirizzo del sito, sostituiscilo in tutti gli indirizzi qui sotto.
+-->
+<OfficeApp xmlns="http://schemas.microsoft.com/office/appforoffice/1.1"
+           xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+           xmlns:bt="http://schemas.microsoft.com/office/officeappbasictypes/1.0"
+           xmlns:ov="http://schemas.microsoft.com/office/taskpaneappversionoverrides"
+           xsi:type="TaskPaneApp">
+  <Id>abb0989a-3f0c-44c1-a809-bee04492e28f</Id>
+  <Version>1.0.0.0</Version>
+  <ProviderName>Gian Marco</ProviderName>
+  <DefaultLocale>it-IT</DefaultLocale>
+  <DisplayName DefaultValue="Gestione Appalti"/>
+  <Description DefaultValue="Gestione di un appalto di lavori: scheda, Contratto e Capitolato, ordini di servizio, verbali, SAL, certificati e relazione OSP, registro degli atti e controlli di coerenza."/>
+  <IconUrl DefaultValue="https://gmggiovani-sys.github.io/gestione-appalti/assets/icon-32.png"/>
+  <HighResolutionIconUrl DefaultValue="https://gmggiovani-sys.github.io/gestione-appalti/assets/icon-64.png"/>
+  <SupportUrl DefaultValue="https://gmggiovani-sys.github.io/gestione-appalti/"/>
+  <AppDomains>
+    <AppDomain>https://gmggiovani-sys.github.io</AppDomain>
+  </AppDomains>
+  <Hosts>
+    <Host Name="Document"/>
+  </Hosts>
+  <Requirements>
+    <Sets DefaultMinVersion="1.1">
+      <Set Name="WordApi" MinVersion="1.3"/>
+    </Sets>
+  </Requirements>
+  <DefaultSettings>
+    <SourceLocation DefaultValue="https://gmggiovani-sys.github.io/gestione-appalti/taskpane.html?pannello=scheda"/>
+  </DefaultSettings>
+  <Permissions>ReadWriteDocument</Permissions>
+
+  <VersionOverrides xmlns="http://schemas.microsoft.com/office/taskpaneappversionoverrides" xsi:type="VersionOverridesV1_0">
+    <Hosts>
+      <Host xsi:type="Document">
+        <DesktopFormFactor>
+          <FunctionFile resid="Commands.Url"/>
+          <ExtensionPoint xsi:type="PrimaryCommandSurface">
+            <CustomTab id="GA.Tab">
+              <Group id="GA.GAppalto">
+                <Label resid="GAppalto.Label"/>
+                <Icon>
+                  <bt:Image size="16" resid="Icon.16"/>
+                  <bt:Image size="32" resid="Icon.32"/>
+                  <bt:Image size="80" resid="Icon.80"/>
+                </Icon>
+                <Control xsi:type="Button" id="GA.Scheda">
+                  <Label resid="Scheda.Label"/>
+                  <Supertip>
+                    <Title resid="Scheda.Label"/>
+                    <Description resid="Scheda.Tip"/>
+                  </Supertip>
+                  <Icon>
+                    <bt:Image size="16" resid="Icon.16"/>
+                    <bt:Image size="32" resid="Icon.32"/>
+                    <bt:Image size="80" resid="Icon.80"/>
+                  </Icon>
+                  <Action xsi:type="ShowTaskpane">
+                    <TaskpaneId>GestioneAppalti</TaskpaneId>
+                    <SourceLocation resid="Taskpane.Scheda"/>
+                  </Action>
+                </Control>
+                <Control xsi:type="Button" id="GA.Registro">
+                  <Label resid="Registro.Label"/>
+                  <Supertip>
+                    <Title resid="Registro.Label"/>
+                    <Description resid="Registro.Tip"/>
+                  </Supertip>
+                  <Icon>
+                    <bt:Image size="16" resid="Icon.16"/>
+                    <bt:Image size="32" resid="Icon.32"/>
+                    <bt:Image size="80" resid="Icon.80"/>
+                  </Icon>
+                  <Action xsi:type="ShowTaskpane">
+                    <TaskpaneId>GestioneAppalti</TaskpaneId>
+                    <SourceLocation resid="Taskpane.Registro"/>
+                  </Action>
+                </Control>
+              </Group>
+              <Group id="GA.GContratto">
+                <Label resid="GContratto.Label"/>
+                <Icon>
+                  <bt:Image size="16" resid="Icon.16"/>
+                  <bt:Image size="32" resid="Icon.32"/>
+                  <bt:Image size="80" resid="Icon.80"/>
+                </Icon>
+                <Control xsi:type="Button" id="GA.Documenti">
+                  <Label resid="Documenti.Label"/>
+                  <Supertip>
+                    <Title resid="Documenti.Label"/>
+                    <Description resid="Documenti.Tip"/>
+                  </Supertip>
+                  <Icon>
+                    <bt:Image size="16" resid="Icon.16"/>
+                    <bt:Image size="32" resid="Icon.32"/>
+                    <bt:Image size="80" resid="Icon.80"/>
+                  </Icon>
+                  <Action xsi:type="ShowTaskpane">
+                    <TaskpaneId>GestioneAppalti</TaskpaneId>
+                    <SourceLocation resid="Taskpane.Documenti"/>
+                  </Action>
+                </Control>
+              </Group>
+              <Group id="GA.GEsecuzione">
+                <Label resid="GEsecuzione.Label"/>
+                <Icon>
+                  <bt:Image size="16" resid="Icon.16"/>
+                  <bt:Image size="32" resid="Icon.32"/>
+                  <bt:Image size="80" resid="Icon.80"/>
+                </Icon>
+                <Control xsi:type="Button" id="GA.Atto">
+                  <Label resid="Atto.Label"/>
+                  <Supertip>
+                    <Title resid="Atto.Label"/>
+                    <Description resid="Atto.Tip"/>
+                  </Supertip>
+                  <Icon>
+                    <bt:Image size="16" resid="Icon.16"/>
+                    <bt:Image size="32" resid="Icon.32"/>
+                    <bt:Image size="80" resid="Icon.80"/>
+                  </Icon>
+                  <Action xsi:type="ShowTaskpane">
+                    <TaskpaneId>GestioneAppalti</TaskpaneId>
+                    <SourceLocation resid="Taskpane.Atto"/>
+                  </Action>
+                </Control>
+              </Group>
+              <Group id="GA.GControlli">
+                <Label resid="GControlli.Label"/>
+                <Icon>
+                  <bt:Image size="16" resid="Icon.16"/>
+                  <bt:Image size="32" resid="Icon.32"/>
+                  <bt:Image size="80" resid="Icon.80"/>
+                </Icon>
+                <Control xsi:type="Button" id="GA.Controlla">
+                  <Label resid="Controlla.Label"/>
+                  <Supertip>
+                    <Title resid="Controlla.Label"/>
+                    <Description resid="Controlla.Tip"/>
+                  </Supertip>
+                  <Icon>
+                    <bt:Image size="16" resid="Icon.16"/>
+                    <bt:Image size="32" resid="Icon.32"/>
+                    <bt:Image size="80" resid="Icon.80"/>
+                  </Icon>
+                  <Action xsi:type="ShowTaskpane">
+                    <TaskpaneId>GestioneAppalti</TaskpaneId>
+                    <SourceLocation resid="Taskpane.Controlla"/>
+                  </Action>
+                </Control>
+              </Group>
+              <Group id="GA.GImpostazioni">
+                <Label resid="GImpostazioni.Label"/>
+                <Icon>
+                  <bt:Image size="16" resid="Icon.16"/>
+                  <bt:Image size="32" resid="Icon.32"/>
+                  <bt:Image size="80" resid="Icon.80"/>
+                </Icon>
+                <Control xsi:type="Button" id="GA.Rubrica">
+                  <Label resid="Rubrica.Label"/>
+                  <Supertip>
+                    <Title resid="Rubrica.Label"/>
+                    <Description resid="Rubrica.Tip"/>
+                  </Supertip>
+                  <Icon>
+                    <bt:Image size="16" resid="Icon.16"/>
+                    <bt:Image size="32" resid="Icon.32"/>
+                    <bt:Image size="80" resid="Icon.80"/>
+                  </Icon>
+                  <Action xsi:type="ShowTaskpane">
+                    <TaskpaneId>GestioneAppalti</TaskpaneId>
+                    <SourceLocation resid="Taskpane.Rubrica"/>
+                  </Action>
+                </Control>
+              </Group>
+              <Label resid="Tab.Label"/>
+            </CustomTab>
+          </ExtensionPoint>
+        </DesktopFormFactor>
+      </Host>
+    </Hosts>
+
+    <Resources>
+      <bt:Images>
+        <bt:Image id="Icon.16" DefaultValue="https://gmggiovani-sys.github.io/gestione-appalti/assets/icon-16.png"/>
+        <bt:Image id="Icon.32" DefaultValue="https://gmggiovani-sys.github.io/gestione-appalti/assets/icon-32.png"/>
+        <bt:Image id="Icon.80" DefaultValue="https://gmggiovani-sys.github.io/gestione-appalti/assets/icon-80.png"/>
+      </bt:Images>
+      <bt:Urls>
+        <bt:Url id="Commands.Url" DefaultValue="https://gmggiovani-sys.github.io/gestione-appalti/commands.html"/>
+        <bt:Url id="Taskpane.Scheda" DefaultValue="https://gmggiovani-sys.github.io/gestione-appalti/taskpane.html?pannello=scheda"/>
+        <bt:Url id="Taskpane.Registro" DefaultValue="https://gmggiovani-sys.github.io/gestione-appalti/taskpane.html?pannello=registro"/>
+        <bt:Url id="Taskpane.Documenti" DefaultValue="https://gmggiovani-sys.github.io/gestione-appalti/taskpane.html?pannello=documenti"/>
+        <bt:Url id="Taskpane.Atto" DefaultValue="https://gmggiovani-sys.github.io/gestione-appalti/taskpane.html?pannello=atti"/>
+        <bt:Url id="Taskpane.Controlla" DefaultValue="https://gmggiovani-sys.github.io/gestione-appalti/taskpane.html?pannello=controlli"/>
+        <bt:Url id="Taskpane.Rubrica" DefaultValue="https://gmggiovani-sys.github.io/gestione-appalti/taskpane.html?pannello=rubrica"/>
+      </bt:Urls>
+      <bt:ShortStrings>
+        <bt:String id="Tab.Label" DefaultValue="Gestione Appalti"/>
+        <bt:String id="GAppalto.Label" DefaultValue="Appalto"/>
+        <bt:String id="Scheda.Label" DefaultValue="Scheda Appalto"/>
+        <bt:String id="Registro.Label" DefaultValue="Registro degli Atti"/>
+        <bt:String id="GContratto.Label" DefaultValue="Contratto"/>
+        <bt:String id="Documenti.Label" DefaultValue="Contratto e Capitolato"/>
+        <bt:String id="GEsecuzione.Label" DefaultValue="Esecuzione"/>
+        <bt:String id="Atto.Label" DefaultValue="Nuovo Atto"/>
+        <bt:String id="GControlli.Label" DefaultValue="Controlli"/>
+        <bt:String id="Controlla.Label" DefaultValue="Controlla Coerenza"/>
+        <bt:String id="GImpostazioni.Label" DefaultValue="Impostazioni"/>
+        <bt:String id="Rubrica.Label" DefaultValue="Rubrica"/>
+      </bt:ShortStrings>
+      <bt:LongStrings>
+        <bt:String id="Scheda.Tip" DefaultValue="Dati dell'appalto: committente, appaltatore, immobile, importi e pagamenti, tempi e penali, voci del Capo III, professionisti e ruoli. I dati si salvano nel documento."/>
+        <bt:String id="Registro.Tip" DefaultValue="Atti dell'appalto: modifica e ricrea, segna definitivo, togli dal registro, inserisci il registro nel documento."/>
+        <bt:String id="Documenti.Tip" DefaultValue="Crea Contratto e Capitolato dalla scheda, aggiorna il documento aperto, importa ed esporta appalto.json."/>
+        <bt:String id="Atto.Tip" DefaultValue="Ordine di servizio, verbali di consegna, sospensione e ripresa, SAL, certificati di ultimazione e di regolare esecuzione, relazione OSP per fasi."/>
+        <bt:String id="Controlla.Tip" DefaultValue="Controlla scheda, voci del Capo III, sequenza degli atti e caselle ancora da compilare nel documento."/>
+        <bt:String id="Rubrica.Tip" DefaultValue="Condomini, amministratori, committenti, imprese e professionisti salvati su questo computer; esporta e importa rubrica.json."/>
+      </bt:LongStrings>
+    </Resources>
+  </VersionOverrides>
+</OfficeApp>

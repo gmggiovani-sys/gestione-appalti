@@ -1,0 +1,2598 @@
+[
+ {
+  "Doc": "con,cap",
+  "Etichetta": "Il Committente è un condominio?",
+  "Gruppo": "1. Committente",
+  "Mostra": "",
+  "Nome": "Condominio",
+  "Nota": "Sceglie il testo per condominio o per altro committente",
+  "Opzioni": [
+   "SI",
+   "NO"
+  ],
+  "Tipo": "scelta"
+ },
+ {
+  "Doc": "atti",
+  "Etichetta": "Committente (come appare negli atti)",
+  "Gruppo": "1. Committente",
+  "Mostra": "",
+  "Nome": "Committente_denominazione",
+  "Nota": "Calcolato: \"Condominio di …\" oppure il nome del Committente",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap",
+  "Etichetta": "Condominio: indirizzo dell'edificio",
+  "Gruppo": "1. Committente",
+  "Mostra": "Condominio=SI",
+  "Nome": "Cond_indirizzo",
+  "Nota": "",
+  "Opzioni": [],
+  "Tipo": "testo"
+ },
+ {
+  "Doc": "con,cap",
+  "Etichetta": "Condominio: codice fiscale",
+  "Gruppo": "1. Committente",
+  "Mostra": "Condominio=SI",
+  "Nome": "Cond_CF",
+  "Nota": "",
+  "Opzioni": [],
+  "Tipo": "testo"
+ },
+ {
+  "Doc": "con,cap",
+  "Etichetta": "Amministratore: nome e cognome / denominazione",
+  "Gruppo": "1. Committente",
+  "Mostra": "Condominio=SI",
+  "Nome": "Amm_nome",
+  "Nota": "",
+  "Opzioni": [],
+  "Tipo": "testo"
+ },
+ {
+  "Doc": "atti",
+  "Etichetta": "Amministratore: genere",
+  "Gruppo": "1. Committente",
+  "Mostra": "Condominio=SI",
+  "Nome": "Amm_genere",
+  "Nota": "Vuoto: dal nome (per nato/nata)",
+  "Opzioni": [
+   "Maschile",
+   "Femminile"
+  ],
+  "Tipo": "scelta"
+ },
+ {
+  "Doc": "con",
+  "Etichetta": "Amministratore: codice fiscale",
+  "Gruppo": "1. Committente",
+  "Mostra": "Condominio=SI",
+  "Nome": "Amm_CF",
+  "Nota": "",
+  "Opzioni": [],
+  "Tipo": "testo"
+ },
+ {
+  "Doc": "con",
+  "Etichetta": "Amministratore: studio in",
+  "Gruppo": "1. Committente",
+  "Mostra": "Condominio=SI",
+  "Nome": "Amm_studio",
+  "Nota": "",
+  "Opzioni": [],
+  "Tipo": "testo"
+ },
+ {
+  "Doc": "atti",
+  "Etichetta": "Amministratore: luogo di nascita",
+  "Gruppo": "1. Committente",
+  "Mostra": "Condominio=SI",
+  "Nome": "Amm_luogo_nascita",
+  "Nota": "",
+  "Opzioni": [],
+  "Tipo": "testo"
+ },
+ {
+  "Doc": "atti",
+  "Etichetta": "Amministratore: data di nascita",
+  "Gruppo": "1. Committente",
+  "Mostra": "Condominio=SI",
+  "Nome": "Amm_data_nascita",
+  "Nota": "",
+  "Opzioni": [],
+  "Tipo": "data"
+ },
+ {
+  "Doc": "atti",
+  "Etichetta": "Amministratore: telefono",
+  "Gruppo": "1. Committente",
+  "Mostra": "Condominio=SI",
+  "Nome": "Amm_tel",
+  "Nota": "",
+  "Opzioni": [],
+  "Tipo": "testo"
+ },
+ {
+  "Doc": "con,cap",
+  "Etichetta": "Data della delibera assembleare",
+  "Gruppo": "1. Committente",
+  "Mostra": "Condominio=SI",
+  "Nome": "Delibera_data",
+  "Nota": "",
+  "Opzioni": [],
+  "Tipo": "data"
+ },
+ {
+  "Doc": "con,cap",
+  "Etichetta": "Committente: nome e cognome / denominazione",
+  "Gruppo": "1. Committente",
+  "Mostra": "Condominio=NO",
+  "Nome": "Comm_nome",
+  "Nota": "Solo se non è un condominio",
+  "Opzioni": [],
+  "Tipo": "testo"
+ },
+ {
+  "Doc": "con",
+  "Etichetta": "Committente: nato/a a … il … / costituita il …",
+  "Gruppo": "1. Committente",
+  "Mostra": "Condominio=NO",
+  "Nome": "Comm_nascita_costituzione",
+  "Nota": "Scrivere la frase intera, es. \"nato a Roma il 3/5/1970\"",
+  "Opzioni": [],
+  "Tipo": "testo"
+ },
+ {
+  "Doc": "con,cap",
+  "Etichetta": "Committente: C.F. / P. IVA",
+  "Gruppo": "1. Committente",
+  "Mostra": "Condominio=NO",
+  "Nome": "Comm_CF_PIVA",
+  "Nota": "",
+  "Opzioni": [],
+  "Tipo": "testo"
+ },
+ {
+  "Doc": "con,cap",
+  "Etichetta": "Committente: residente / con sede in …",
+  "Gruppo": "1. Committente",
+  "Mostra": "Condominio=NO",
+  "Nome": "Comm_residenza_sede",
+  "Nota": "Scrivere la frase intera, es. \"residente in Via Roma 1, Milano\"",
+  "Opzioni": [],
+  "Tipo": "testo"
+ },
+ {
+  "Doc": "con",
+  "Etichetta": "Committente: legale rappresentante",
+  "Gruppo": "1. Committente",
+  "Mostra": "Condominio=NO",
+  "Nome": "Comm_legale_rappr",
+  "Nota": "Scrivere - se persona fisica",
+  "Opzioni": [],
+  "Tipo": "testo"
+ },
+ {
+  "Doc": "con",
+  "Etichetta": "Committente: PEC o indirizzo per le comunicazioni",
+  "Gruppo": "1. Committente",
+  "Mostra": "",
+  "Nome": "Committente_PEC",
+  "Nota": "",
+  "Opzioni": [],
+  "Tipo": "testo"
+ },
+ {
+  "Doc": "atti",
+  "Etichetta": "Amministratore: nato/nata",
+  "Gruppo": "0. Testi calcolati",
+  "Mostra": "",
+  "Nome": "Amm_nato",
+  "Nota": "",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con",
+  "Etichetta": "Legale rappresentante: nato/nata",
+  "Gruppo": "0. Testi calcolati",
+  "Mostra": "",
+  "Nome": "App_LR_nato",
+  "Nota": "",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "cap",
+  "Etichetta": "Capitolato II.6: anticipo",
+  "Gruppo": "0. Testi calcolati",
+  "Mostra": "",
+  "Nome": "Clausola_anticipo",
+  "Nota": "",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "cap",
+  "Etichetta": "Capitolato II.6: ritardo nel pagamento di un S.A.L. / di una rata",
+  "Gruppo": "0. Testi calcolati",
+  "Mostra": "",
+  "Nome": "Acconto_ritardo",
+  "Nota": "",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "atti",
+  "Etichetta": "Intestazione degli atti: Direttore dei lavori e Coordinatore (se designato)",
+  "Gruppo": "0. Testi calcolati",
+  "Mostra": "",
+  "Nome": "Intestazione_tecnici",
+  "Nota": "",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "atti",
+  "Etichetta": "Corrispettivo a corpo / a misura / a corpo e a misura",
+  "Gruppo": "0. Testi calcolati",
+  "Mostra": "",
+  "Nome": "Corrispettivo_modo",
+  "Nota": "",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "atti",
+  "Etichetta": "Verbale di consegna: POS e Coordinatore (designato o no)",
+  "Gruppo": "0. Testi calcolati",
+  "Mostra": "",
+  "Nome": "Sicurezza_POS",
+  "Nota": "",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "atti",
+  "Etichetta": "Ordine di servizio: trasmissione in copia",
+  "Gruppo": "0. Testi calcolati",
+  "Mostra": "",
+  "Nome": "OdS_copia",
+  "Nota": "",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "atti",
+  "Etichetta": "Carta intestata: nome del Direttore dei lavori",
+  "Gruppo": "0. Testi calcolati",
+  "Mostra": "",
+  "Nome": "Intestazione_DL_nome",
+  "Nota": "",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "atti",
+  "Etichetta": "Carta intestata: iscrizione all'albo",
+  "Gruppo": "0. Testi calcolati",
+  "Mostra": "",
+  "Nome": "Intestazione_DL_albo",
+  "Nota": "",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "atti",
+  "Etichetta": "Carta intestata: studio, telefono, e-mail, PEC",
+  "Gruppo": "0. Testi calcolati",
+  "Mostra": "",
+  "Nome": "Intestazione_DL_recapiti",
+  "Nota": "",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "atti",
+  "Etichetta": "Carta intestata: nome e professione (es. Maria Rossi Architetto)",
+  "Gruppo": "0. Testi calcolati",
+  "Mostra": "",
+  "Nome": "Intestazione_DL_firma",
+  "Nota": "",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "atti",
+  "Etichetta": "Carta intestata: recapiti uno per riga",
+  "Gruppo": "0. Testi calcolati",
+  "Mostra": "",
+  "Nome": "Intestazione_DL_righe",
+  "Nota": "",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "atti",
+  "Etichetta": "Committente con i dati completi (per le pratiche)",
+  "Gruppo": "0. Testi calcolati",
+  "Mostra": "",
+  "Nome": "Committente_estesa",
+  "Nota": "",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap",
+  "Etichetta": "Ragione sociale",
+  "Gruppo": "2. Appaltatore",
+  "Mostra": "",
+  "Nome": "App_ragione_sociale",
+  "Nota": "",
+  "Opzioni": [],
+  "Tipo": "testo"
+ },
+ {
+  "Doc": "con,cap",
+  "Etichetta": "Sede",
+  "Gruppo": "2. Appaltatore",
+  "Mostra": "",
+  "Nome": "App_sede",
+  "Nota": "",
+  "Opzioni": [],
+  "Tipo": "testo"
+ },
+ {
+  "Doc": "con,cap",
+  "Etichetta": "C.F. / P. IVA",
+  "Gruppo": "2. Appaltatore",
+  "Mostra": "",
+  "Nome": "App_CF_PIVA",
+  "Nota": "",
+  "Opzioni": [],
+  "Tipo": "testo"
+ },
+ {
+  "Doc": "con",
+  "Etichetta": "Registro Imprese di",
+  "Gruppo": "2. Appaltatore",
+  "Mostra": "",
+  "Nome": "App_CCIAA",
+  "Nota": "",
+  "Opzioni": [],
+  "Tipo": "testo"
+ },
+ {
+  "Doc": "con",
+  "Etichetta": "Numero di iscrizione",
+  "Gruppo": "2. Appaltatore",
+  "Mostra": "",
+  "Nome": "App_REA_numero",
+  "Nota": "",
+  "Opzioni": [],
+  "Tipo": "testo"
+ },
+ {
+  "Doc": "con",
+  "Etichetta": "Legale rappresentante",
+  "Gruppo": "2. Appaltatore",
+  "Mostra": "",
+  "Nome": "App_LR_nome",
+  "Nota": "",
+  "Opzioni": [],
+  "Tipo": "testo"
+ },
+ {
+  "Doc": "con",
+  "Etichetta": "Legale rappresentante: genere",
+  "Gruppo": "2. Appaltatore",
+  "Mostra": "",
+  "Nome": "App_LR_genere",
+  "Nota": "Vuoto: dal nome (per nato/nata)",
+  "Opzioni": [
+   "Maschile",
+   "Femminile"
+  ],
+  "Tipo": "scelta"
+ },
+ {
+  "Doc": "con",
+  "Etichetta": "Legale rappresentante: luogo di nascita",
+  "Gruppo": "2. Appaltatore",
+  "Mostra": "",
+  "Nome": "App_LR_luogo_nascita",
+  "Nota": "",
+  "Opzioni": [],
+  "Tipo": "testo"
+ },
+ {
+  "Doc": "con",
+  "Etichetta": "Legale rappresentante: data di nascita",
+  "Gruppo": "2. Appaltatore",
+  "Mostra": "",
+  "Nome": "App_LR_data_nascita",
+  "Nota": "",
+  "Opzioni": [],
+  "Tipo": "data"
+ },
+ {
+  "Doc": "con",
+  "Etichetta": "Patente a crediti n.",
+  "Gruppo": "2. Appaltatore",
+  "Mostra": "",
+  "Nome": "App_patente_numero",
+  "Nota": "",
+  "Opzioni": [],
+  "Tipo": "testo"
+ },
+ {
+  "Doc": "con",
+  "Etichetta": "CCNL applicato",
+  "Gruppo": "2. Appaltatore",
+  "Mostra": "",
+  "Nome": "App_CCNL",
+  "Nota": "",
+  "Opzioni": [],
+  "Tipo": "testo"
+ },
+ {
+  "Doc": "con",
+  "Etichetta": "IBAN",
+  "Gruppo": "2. Appaltatore",
+  "Mostra": "",
+  "Nome": "App_IBAN",
+  "Nota": "",
+  "Opzioni": [],
+  "Tipo": "testo"
+ },
+ {
+  "Doc": "con",
+  "Etichetta": "PEC o indirizzo per le comunicazioni",
+  "Gruppo": "2. Appaltatore",
+  "Mostra": "",
+  "Nome": "App_PEC",
+  "Nota": "",
+  "Opzioni": [],
+  "Tipo": "testo"
+ },
+ {
+  "Doc": "con,atti",
+  "Etichetta": "Tecnico responsabile del cantiere",
+  "Gruppo": "2. Appaltatore",
+  "Mostra": "",
+  "Nome": "App_tecnico_cantiere",
+  "Nota": "",
+  "Opzioni": [],
+  "Tipo": "testo"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Tipo di lavori",
+  "Gruppo": "3. Immobile e lavori",
+  "Mostra": "",
+  "Nome": "Lavori_tipo",
+  "Nota": "",
+  "Opzioni": [
+   "manutenzione ordinaria",
+   "manutenzione straordinaria",
+   "ristrutturazione edilizia",
+   "restauro e risanamento conservativo"
+  ],
+  "Tipo": "scelta"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Descrizione sintetica dei lavori",
+  "Gruppo": "3. Immobile e lavori",
+  "Mostra": "",
+  "Nome": "Lavori_descrizione",
+  "Nota": "",
+  "Opzioni": [],
+  "Tipo": "testo_lungo"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Comune dell'immobile",
+  "Gruppo": "3. Immobile e lavori",
+  "Mostra": "",
+  "Nome": "Immobile_comune",
+  "Nota": "",
+  "Opzioni": [],
+  "Tipo": "testo"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Indirizzo dell'immobile",
+  "Gruppo": "3. Immobile e lavori",
+  "Mostra": "",
+  "Nome": "Immobile_indirizzo",
+  "Nota": "",
+  "Opzioni": [],
+  "Tipo": "testo"
+ },
+ {
+  "Doc": "con",
+  "Etichetta": "Titolo edilizio",
+  "Gruppo": "3. Immobile e lavori",
+  "Mostra": "",
+  "Nome": "Titolo_tipo",
+  "Nota": "",
+  "Opzioni": [
+   "CILA",
+   "CILAS",
+   "SCIA",
+   "permesso di costruire",
+   "attività edilizia libera"
+  ],
+  "Tipo": "scelta"
+ },
+ {
+  "Doc": "con",
+  "Etichetta": "Titolo edilizio: numero",
+  "Gruppo": "3. Immobile e lavori",
+  "Mostra": "",
+  "Nome": "Titolo_numero",
+  "Nota": "",
+  "Opzioni": [],
+  "Tipo": "testo"
+ },
+ {
+  "Doc": "con",
+  "Etichetta": "Titolo edilizio: data",
+  "Gruppo": "3. Immobile e lavori",
+  "Mostra": "",
+  "Nome": "Titolo_data",
+  "Nota": "",
+  "Opzioni": [],
+  "Tipo": "data"
+ },
+ {
+  "Doc": "con",
+  "Etichetta": "Titolo edilizio: presentato al Comune di",
+  "Gruppo": "3. Immobile e lavori",
+  "Mostra": "",
+  "Nome": "Titolo_comune",
+  "Nota": "",
+  "Opzioni": [],
+  "Tipo": "testo"
+ },
+ {
+  "Doc": "con",
+  "Etichetta": "Data dell'offerta dell'Appaltatore",
+  "Gruppo": "3. Immobile e lavori",
+  "Mostra": "",
+  "Nome": "Offerta_data",
+  "Nota": "",
+  "Opzioni": [],
+  "Tipo": "data"
+ },
+ {
+  "Doc": "con,cap",
+  "Etichetta": "di cui lavori a corpo (euro)",
+  "Gruppo": "4. Importi e pagamenti",
+  "Mostra": "",
+  "Nome": "Importo_corpo",
+  "Nota": "Somma delle voci a corpo del Capo III",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap",
+  "Etichetta": "di cui lavori a misura, importo stimato (euro)",
+  "Gruppo": "4. Importi e pagamenti",
+  "Mostra": "",
+  "Nome": "Importo_misura",
+  "Nota": "Somma delle voci a misura del Capo III",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Importo complessivo dei lavori (euro)",
+  "Gruppo": "4. Importi e pagamenti",
+  "Mostra": "",
+  "Nome": "Importo_lavori",
+  "Nota": "Con le voci del Capo III: voci a corpo + voci a misura + costi della sicurezza",
+  "Opzioni": [],
+  "Tipo": "importo"
+ },
+ {
+  "Doc": "con,cap",
+  "Etichetta": "Importo dei lavori in lettere",
+  "Gruppo": "4. Importi e pagamenti",
+  "Mostra": "",
+  "Nome": "Importo_lavori_lettere",
+  "Nota": "Calcolato dall'importo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Costi della sicurezza, non soggetti a ribasso (euro)",
+  "Gruppo": "4. Importi e pagamenti",
+  "Mostra": "",
+  "Nome": "Oneri_sicurezza",
+  "Nota": "",
+  "Opzioni": [],
+  "Tipo": "importo"
+ },
+ {
+  "Doc": "cap",
+  "Etichetta": "Anticipo alla firma (%)",
+  "Gruppo": "4. Importi e pagamenti",
+  "Mostra": "",
+  "Nome": "Anticipo_perc",
+  "Nota": "",
+  "Opzioni": [],
+  "Tipo": "percentuale"
+ },
+ {
+  "Doc": "cap",
+  "Etichetta": "Prezzario della Regione (nuovi prezzi)",
+  "Gruppo": "4. Importi e pagamenti",
+  "Mostra": "",
+  "Nome": "Prezzario_regione",
+  "Nota": "",
+  "Opzioni": [],
+  "Tipo": "testo"
+ },
+ {
+  "Doc": "cap",
+  "Etichetta": "Prezzario DEI: volume ed edizione",
+  "Gruppo": "4. Importi e pagamenti",
+  "Mostra": "",
+  "Nome": "Prezzario_DEI",
+  "Nota": "es. Recupero, ristrutturazione, manutenzione – 2° semestre 2026",
+  "Opzioni": [],
+  "Tipo": "testo"
+ },
+ {
+  "Doc": "cap",
+  "Etichetta": "Ribasso sul prezzario (%)",
+  "Gruppo": "4. Importi e pagamenti",
+  "Mostra": "",
+  "Nome": "Ribasso_perc",
+  "Nota": "",
+  "Opzioni": [],
+  "Tipo": "percentuale"
+ },
+ {
+  "Doc": "cap",
+  "Etichetta": "Pagamenti in acconto",
+  "Gruppo": "4. Importi e pagamenti",
+  "Mostra": "",
+  "Nome": "Pagamento",
+  "Nota": "SAL: a stati di avanzamento; Rate: rate di pari importo a cadenza fissa",
+  "Opzioni": [
+   "SAL",
+   "Rate"
+  ],
+  "Tipo": "scelta"
+ },
+ {
+  "Doc": "cap",
+  "Etichetta": "SAL al raggiungimento di ogni importo netto di (euro)",
+  "Gruppo": "4. Importi e pagamenti",
+  "Mostra": "Pagamento=SAL",
+  "Nome": "SAL_importo",
+  "Nota": "",
+  "Opzioni": [],
+  "Tipo": "importo"
+ },
+ {
+  "Doc": "cap",
+  "Etichetta": "Numero di rate",
+  "Gruppo": "4. Importi e pagamenti",
+  "Mostra": "Pagamento=Rate",
+  "Nome": "Rate_numero",
+  "Nota": "",
+  "Opzioni": [],
+  "Tipo": "numero"
+ },
+ {
+  "Doc": "cap",
+  "Etichetta": "Una rata ogni (giorni, dalla consegna)",
+  "Gruppo": "4. Importi e pagamenti",
+  "Mostra": "Pagamento=Rate",
+  "Nome": "Rate_intervallo_giorni",
+  "Nota": "",
+  "Opzioni": [],
+  "Tipo": "giorni"
+ },
+ {
+  "Doc": "cap",
+  "Etichetta": "Importo di ciascuna rata (euro)",
+  "Gruppo": "4. Importi e pagamenti",
+  "Mostra": "Pagamento=Rate",
+  "Nome": "Rata_importo",
+  "Nota": "Importo complessivo, dedotto l'anticipo, diviso per il numero di rate",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "cap",
+  "Etichetta": "Pagamento entro giorni dal certificato",
+  "Gruppo": "4. Importi e pagamenti",
+  "Mostra": "",
+  "Nome": "SAL_giorni_pagamento",
+  "Nota": "",
+  "Opzioni": [],
+  "Tipo": "giorni"
+ },
+ {
+  "Doc": "con,cap",
+  "Etichetta": "Massimale polizza RCT/RCO (euro)",
+  "Gruppo": "4. Importi e pagamenti",
+  "Mostra": "",
+  "Nome": "RCT_massimale",
+  "Nota": "",
+  "Opzioni": [],
+  "Tipo": "importo"
+ },
+ {
+  "Doc": "con,cap",
+  "Etichetta": "Garanzia contrattuale (anni)",
+  "Gruppo": "4. Importi e pagamenti",
+  "Mostra": "",
+  "Nome": "Garanzia_anni",
+  "Nota": "",
+  "Opzioni": [],
+  "Tipo": "numero"
+ },
+ {
+  "Doc": "con",
+  "Etichetta": "Consegna dei lavori entro giorni dalla firma",
+  "Gruppo": "5. Tempi e penali",
+  "Mostra": "",
+  "Nome": "Consegna_giorni",
+  "Nota": "",
+  "Opzioni": [],
+  "Tipo": "giorni"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Durata dei lavori (giorni)",
+  "Gruppo": "5. Tempi e penali",
+  "Mostra": "",
+  "Nome": "Durata_giorni",
+  "Nota": "",
+  "Opzioni": [],
+  "Tipo": "giorni"
+ },
+ {
+  "Doc": "con,cap",
+  "Etichetta": "Durata in lettere",
+  "Gruppo": "5. Tempi e penali",
+  "Mostra": "",
+  "Nome": "Durata_giorni_lettere",
+  "Nota": "Calcolato dalla durata",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap",
+  "Etichetta": "Giorni",
+  "Gruppo": "5. Tempi e penali",
+  "Mostra": "",
+  "Nome": "Durata_tipo",
+  "Nota": "",
+  "Opzioni": [
+   "naturali e consecutivi",
+   "lavorativi"
+  ],
+  "Tipo": "scelta"
+ },
+ {
+  "Doc": "con,cap",
+  "Etichetta": "Penale giornaliera (per mille dell'importo)",
+  "Gruppo": "5. Tempi e penali",
+  "Mostra": "",
+  "Nome": "Penale_per_mille",
+  "Nota": "Da 0,5 a 1,5 per mille dell'importo netto (art. 126 D.Lgs. 36/2023)",
+  "Opzioni": [],
+  "Tipo": "numero"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Penale giornaliera (euro)",
+  "Gruppo": "5. Tempi e penali",
+  "Mostra": "",
+  "Nome": "Penale_giornaliera",
+  "Nota": "Calcolata dal per mille, se indicato",
+  "Opzioni": [],
+  "Tipo": "importo"
+ },
+ {
+  "Doc": "cap",
+  "Etichetta": "Penale giornaliera in lettere",
+  "Gruppo": "5. Tempi e penali",
+  "Mostra": "",
+  "Nome": "Penale_giornaliera_lettere",
+  "Nota": "Calcolato dalla penale",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con",
+  "Etichetta": "Penali: massimo (% del corrispettivo)",
+  "Gruppo": "5. Tempi e penali",
+  "Mostra": "",
+  "Nome": "Penale_max_perc",
+  "Nota": "10% (art. 126 D.Lgs. 36/2023)",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con",
+  "Etichetta": "Risoluzione per ritardo superiore a giorni",
+  "Gruppo": "5. Tempi e penali",
+  "Mostra": "",
+  "Nome": "Ritardo_max_giorni",
+  "Nota": "",
+  "Opzioni": [],
+  "Tipo": "giorni"
+ },
+ {
+  "Doc": "con",
+  "Etichetta": "Termine per sanare il DURC (giorni)",
+  "Gruppo": "5. Tempi e penali",
+  "Mostra": "",
+  "Nome": "DURC_termine_giorni",
+  "Nota": "",
+  "Opzioni": [],
+  "Tipo": "giorni"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Direttore dei lavori: titolo, nome e cognome",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "DL_nome",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Direttore dei lavori: Ordine/Collegio",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "DL_albo",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Direttore dei lavori: Ordine/Collegio di",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "DL_albo_sede",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Direttore dei lavori: numero di iscrizione",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "DL_albo_numero",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Direttore dei lavori: codice fiscale",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "DL_CF",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Direttore dei lavori: partita IVA",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "DL_PIVA",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Direttore dei lavori: indirizzo dello studio",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "DL_studio",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Direttore dei lavori: telefono",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "DL_tel",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Direttore dei lavori: e-mail",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "DL_email",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Direttore dei lavori: PEC",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "DL_PEC",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Direttore dei lavori: titolo (Arch., Ing.…)",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "DL_titolo",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Direttore dei lavori: nome e cognome senza titolo",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "DL_nome_proprio",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Direttore dei lavori: genere (M/F)",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "DL_genere",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Direttore dei lavori: il/la",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "DL_il",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Direttore dei lavori: Il/La",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "DL_Il",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Direttore dei lavori: del/della",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "DL_del",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Direttore dei lavori: al/alla",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "DL_al",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Direttore dei lavori: dal/dalla",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "DL_dal",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Direttore dei lavori: un/una",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "DL_un",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Direttore dei lavori: desinenza o/a",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "DL_o",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Direttore dei lavori: il sottoscritto / la sottoscritta",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "DL_il_sottoscritto",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Direttore dei lavori: Il sottoscritto / La sottoscritta",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "DL_Il_sottoscritto",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Direttore dei lavori: sottoscritto/a",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "DL_sottoscritto",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Direttore dei lavori: iscritto/a",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "DL_iscritto",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Direttore dei lavori: nato/a",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "DL_nato",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Direttore dei lavori: incaricato/a",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "DL_incaricato",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Responsabile dei lavori: titolo, nome e cognome",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "RL_nome",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Responsabile dei lavori: Ordine/Collegio",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "RL_albo",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Responsabile dei lavori: Ordine/Collegio di",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "RL_albo_sede",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Responsabile dei lavori: numero di iscrizione",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "RL_albo_numero",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Responsabile dei lavori: codice fiscale",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "RL_CF",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Responsabile dei lavori: partita IVA",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "RL_PIVA",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Responsabile dei lavori: indirizzo dello studio",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "RL_studio",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Responsabile dei lavori: telefono",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "RL_tel",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Responsabile dei lavori: e-mail",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "RL_email",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Responsabile dei lavori: PEC",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "RL_PEC",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Responsabile dei lavori: titolo (Arch., Ing.…)",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "RL_titolo",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Responsabile dei lavori: nome e cognome senza titolo",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "RL_nome_proprio",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Responsabile dei lavori: genere (M/F)",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "RL_genere",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Responsabile dei lavori: il/la",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "RL_il",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Responsabile dei lavori: Il/La",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "RL_Il",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Responsabile dei lavori: del/della",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "RL_del",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Responsabile dei lavori: al/alla",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "RL_al",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Responsabile dei lavori: dal/dalla",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "RL_dal",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Responsabile dei lavori: un/una",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "RL_un",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Responsabile dei lavori: desinenza o/a",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "RL_o",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Responsabile dei lavori: il sottoscritto / la sottoscritta",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "RL_il_sottoscritto",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Responsabile dei lavori: Il sottoscritto / La sottoscritta",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "RL_Il_sottoscritto",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Responsabile dei lavori: sottoscritto/a",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "RL_sottoscritto",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Responsabile dei lavori: iscritto/a",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "RL_iscritto",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Responsabile dei lavori: nato/a",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "RL_nato",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Responsabile dei lavori: incaricato/a",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "RL_incaricato",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Coordinatore sicurezza esecuzione: titolo, nome e cognome",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "CSE_nome",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Coordinatore sicurezza esecuzione: Ordine/Collegio",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "CSE_albo",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Coordinatore sicurezza esecuzione: Ordine/Collegio di",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "CSE_albo_sede",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Coordinatore sicurezza esecuzione: numero di iscrizione",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "CSE_albo_numero",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Coordinatore sicurezza esecuzione: codice fiscale",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "CSE_CF",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Coordinatore sicurezza esecuzione: partita IVA",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "CSE_PIVA",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Coordinatore sicurezza esecuzione: indirizzo dello studio",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "CSE_studio",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Coordinatore sicurezza esecuzione: telefono",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "CSE_tel",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Coordinatore sicurezza esecuzione: e-mail",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "CSE_email",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Coordinatore sicurezza esecuzione: PEC",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "CSE_PEC",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Coordinatore sicurezza esecuzione: titolo (Arch., Ing.…)",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "CSE_titolo",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Coordinatore sicurezza esecuzione: nome e cognome senza titolo",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "CSE_nome_proprio",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Coordinatore sicurezza esecuzione: genere (M/F)",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "CSE_genere",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Coordinatore sicurezza esecuzione: il/la",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "CSE_il",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Coordinatore sicurezza esecuzione: Il/La",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "CSE_Il",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Coordinatore sicurezza esecuzione: del/della",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "CSE_del",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Coordinatore sicurezza esecuzione: al/alla",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "CSE_al",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Coordinatore sicurezza esecuzione: dal/dalla",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "CSE_dal",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Coordinatore sicurezza esecuzione: un/una",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "CSE_un",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Coordinatore sicurezza esecuzione: desinenza o/a",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "CSE_o",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Coordinatore sicurezza esecuzione: il sottoscritto / la sottoscritta",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "CSE_il_sottoscritto",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Coordinatore sicurezza esecuzione: Il sottoscritto / La sottoscritta",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "CSE_Il_sottoscritto",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Coordinatore sicurezza esecuzione: sottoscritto/a",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "CSE_sottoscritto",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Coordinatore sicurezza esecuzione: iscritto/a",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "CSE_iscritto",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Coordinatore sicurezza esecuzione: nato/a",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "CSE_nato",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Coordinatore sicurezza esecuzione: incaricato/a",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "CSE_incaricato",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Coordinatore sicurezza progettazione: titolo, nome e cognome",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "CSP_nome",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Coordinatore sicurezza progettazione: Ordine/Collegio",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "CSP_albo",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Coordinatore sicurezza progettazione: Ordine/Collegio di",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "CSP_albo_sede",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Coordinatore sicurezza progettazione: numero di iscrizione",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "CSP_albo_numero",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Coordinatore sicurezza progettazione: codice fiscale",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "CSP_CF",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Coordinatore sicurezza progettazione: partita IVA",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "CSP_PIVA",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Coordinatore sicurezza progettazione: indirizzo dello studio",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "CSP_studio",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Coordinatore sicurezza progettazione: telefono",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "CSP_tel",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Coordinatore sicurezza progettazione: e-mail",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "CSP_email",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Coordinatore sicurezza progettazione: PEC",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "CSP_PEC",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Coordinatore sicurezza progettazione: titolo (Arch., Ing.…)",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "CSP_titolo",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Coordinatore sicurezza progettazione: nome e cognome senza titolo",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "CSP_nome_proprio",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Coordinatore sicurezza progettazione: genere (M/F)",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "CSP_genere",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Coordinatore sicurezza progettazione: il/la",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "CSP_il",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Coordinatore sicurezza progettazione: Il/La",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "CSP_Il",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Coordinatore sicurezza progettazione: del/della",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "CSP_del",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Coordinatore sicurezza progettazione: al/alla",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "CSP_al",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Coordinatore sicurezza progettazione: dal/dalla",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "CSP_dal",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Coordinatore sicurezza progettazione: un/una",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "CSP_un",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Coordinatore sicurezza progettazione: desinenza o/a",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "CSP_o",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Coordinatore sicurezza progettazione: il sottoscritto / la sottoscritta",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "CSP_il_sottoscritto",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Coordinatore sicurezza progettazione: Il sottoscritto / La sottoscritta",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "CSP_Il_sottoscritto",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Coordinatore sicurezza progettazione: sottoscritto/a",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "CSP_sottoscritto",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Coordinatore sicurezza progettazione: iscritto/a",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "CSP_iscritto",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Coordinatore sicurezza progettazione: nato/a",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "CSP_nato",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Coordinatore sicurezza progettazione: incaricato/a",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "CSP_incaricato",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Progettista: titolo, nome e cognome",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "Prog_nome",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Progettista: Ordine/Collegio",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "Prog_albo",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Progettista: Ordine/Collegio di",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "Prog_albo_sede",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Progettista: numero di iscrizione",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "Prog_albo_numero",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Progettista: codice fiscale",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "Prog_CF",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Progettista: partita IVA",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "Prog_PIVA",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Progettista: indirizzo dello studio",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "Prog_studio",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Progettista: telefono",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "Prog_tel",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Progettista: e-mail",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "Prog_email",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Progettista: PEC",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "Prog_PEC",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Progettista: titolo (Arch., Ing.…)",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "Prog_titolo",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Progettista: nome e cognome senza titolo",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "Prog_nome_proprio",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Progettista: genere (M/F)",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "Prog_genere",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Progettista: il/la",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "Prog_il",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Progettista: Il/La",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "Prog_Il",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Progettista: del/della",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "Prog_del",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Progettista: al/alla",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "Prog_al",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Progettista: dal/dalla",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "Prog_dal",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Progettista: un/una",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "Prog_un",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Progettista: desinenza o/a",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "Prog_o",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Progettista: il sottoscritto / la sottoscritta",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "Prog_il_sottoscritto",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Progettista: Il sottoscritto / La sottoscritta",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "Prog_Il_sottoscritto",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Progettista: sottoscritto/a",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "Prog_sottoscritto",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Progettista: iscritto/a",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "Prog_iscritto",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Progettista: nato/a",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "Prog_nato",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Progettista: incaricato/a",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "Prog_incaricato",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Tecnico delle pratiche: titolo, nome e cognome",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "Tec_nome",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Tecnico delle pratiche: Ordine/Collegio",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "Tec_albo",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Tecnico delle pratiche: Ordine/Collegio di",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "Tec_albo_sede",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Tecnico delle pratiche: numero di iscrizione",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "Tec_albo_numero",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Tecnico delle pratiche: codice fiscale",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "Tec_CF",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Tecnico delle pratiche: partita IVA",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "Tec_PIVA",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Tecnico delle pratiche: indirizzo dello studio",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "Tec_studio",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Tecnico delle pratiche: telefono",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "Tec_tel",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Tecnico delle pratiche: e-mail",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "Tec_email",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Tecnico delle pratiche: PEC",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "Tec_PEC",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Tecnico delle pratiche: titolo (Arch., Ing.…)",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "Tec_titolo",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Tecnico delle pratiche: nome e cognome senza titolo",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "Tec_nome_proprio",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Tecnico delle pratiche: genere (M/F)",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "Tec_genere",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Tecnico delle pratiche: il/la",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "Tec_il",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Tecnico delle pratiche: Il/La",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "Tec_Il",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Tecnico delle pratiche: del/della",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "Tec_del",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Tecnico delle pratiche: al/alla",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "Tec_al",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Tecnico delle pratiche: dal/dalla",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "Tec_dal",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Tecnico delle pratiche: un/una",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "Tec_un",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Tecnico delle pratiche: desinenza o/a",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "Tec_o",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Tecnico delle pratiche: il sottoscritto / la sottoscritta",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "Tec_il_sottoscritto",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Tecnico delle pratiche: Il sottoscritto / La sottoscritta",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "Tec_Il_sottoscritto",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Tecnico delle pratiche: sottoscritto/a",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "Tec_sottoscritto",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Tecnico delle pratiche: iscritto/a",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "Tec_iscritto",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Tecnico delle pratiche: nato/a",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "Tec_nato",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Tecnico delle pratiche: incaricato/a",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "Tec_incaricato",
+  "Nota": "Dal professionista assegnato al ruolo",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap,atti",
+  "Etichetta": "Responsabile dei lavori: in qualità di",
+  "Gruppo": "0. Ruoli",
+  "Mostra": "",
+  "Nome": "RL_qualita",
+  "Nota": "Committente / amministratore pro tempore del Condominio / professionista incaricato",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con",
+  "Etichetta": "Luogo della stipula",
+  "Gruppo": "7. Stipula e comunicazioni",
+  "Mostra": "",
+  "Nome": "Luogo_stipula",
+  "Nota": "",
+  "Opzioni": [],
+  "Tipo": "testo"
+ },
+ {
+  "Doc": "con,atti",
+  "Etichetta": "Data della stipula",
+  "Gruppo": "7. Stipula e comunicazioni",
+  "Mostra": "",
+  "Nome": "Data_stipula",
+  "Nota": "",
+  "Opzioni": [],
+  "Tipo": "data"
+ },
+ {
+  "Doc": "con",
+  "Etichetta": "Foro competente",
+  "Gruppo": "7. Stipula e comunicazioni",
+  "Mostra": "",
+  "Nome": "Foro",
+  "Nota": "",
+  "Opzioni": [],
+  "Tipo": "testo"
+ },
+ {
+  "Doc": "con",
+  "Etichetta": "Spese di bollo e registrazione a carico di",
+  "Gruppo": "7. Stipula e comunicazioni",
+  "Mostra": "",
+  "Nome": "Spese_carico",
+  "Nota": "",
+  "Opzioni": [],
+  "Tipo": "testo"
+ },
+ {
+  "Doc": "con,cap",
+  "Etichetta": "Contratto: composizione del corrispettivo",
+  "Gruppo": "0. Testi calcolati",
+  "Mostra": "",
+  "Nome": "Corrispettivo_dettaglio",
+  "Nota": "",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap",
+  "Etichetta": "Contratto: regime del corrispettivo",
+  "Gruppo": "0. Testi calcolati",
+  "Mostra": "",
+  "Nome": "Clausola_corrispettivo",
+  "Nota": "",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap",
+  "Etichetta": "Capitolato: natura dell'appalto e quantità",
+  "Gruppo": "0. Testi calcolati",
+  "Mostra": "",
+  "Nome": "Clausola_quantita",
+  "Nota": "",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap",
+  "Etichetta": "Capitolato: natura dei prezzi",
+  "Gruppo": "0. Testi calcolati",
+  "Mostra": "",
+  "Nome": "Clausola_prezzi",
+  "Nota": "",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap",
+  "Etichetta": "Capitolato: pagamenti in acconto",
+  "Gruppo": "0. Testi calcolati",
+  "Mostra": "",
+  "Nome": "Clausola_pagamenti",
+  "Nota": "",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "atti",
+  "Etichetta": "Data di consegna dei lavori",
+  "Gruppo": "8. Esecuzione (aggiornati dagli atti)",
+  "Mostra": "",
+  "Nome": "Consegna_data",
+  "Nota": "Dal verbale di consegna",
+  "Opzioni": [],
+  "Tipo": "data"
+ },
+ {
+  "Doc": "atti",
+  "Etichetta": "Giorni di sospensione",
+  "Gruppo": "8. Esecuzione (aggiornati dagli atti)",
+  "Mostra": "",
+  "Nome": "Sospensioni_giorni",
+  "Nota": "Somma dei verbali di sospensione e ripresa",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "atti",
+  "Etichetta": "Termine per l'ultimazione",
+  "Gruppo": "8. Esecuzione (aggiornati dagli atti)",
+  "Mostra": "",
+  "Nome": "Termine_ultimazione",
+  "Nota": "Consegna + durata + sospensioni",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "atti",
+  "Etichetta": "Data di ultimazione dei lavori",
+  "Gruppo": "8. Esecuzione (aggiornati dagli atti)",
+  "Mostra": "",
+  "Nome": "Ultimazione_data",
+  "Nota": "Dal certificato di ultimazione",
+  "Opzioni": [],
+  "Tipo": "data"
+ },
+ {
+  "Doc": "cap",
+  "Etichetta": "Economie: operaio specializzato (€/ora)",
+  "Gruppo": "9. Capitolato: economie",
+  "Mostra": "",
+  "Nome": "Economia_op_specializzato",
+  "Nota": "",
+  "Opzioni": [],
+  "Tipo": "importo"
+ },
+ {
+  "Doc": "cap",
+  "Etichetta": "Economie: operaio qualificato (€/ora)",
+  "Gruppo": "9. Capitolato: economie",
+  "Mostra": "",
+  "Nome": "Economia_op_qualificato",
+  "Nota": "",
+  "Opzioni": [],
+  "Tipo": "importo"
+ },
+ {
+  "Doc": "cap",
+  "Etichetta": "Economie: operaio comune (€/ora)",
+  "Gruppo": "9. Capitolato: economie",
+  "Mostra": "",
+  "Nome": "Economia_op_comune",
+  "Nota": "",
+  "Opzioni": [],
+  "Tipo": "importo"
+ },
+ {
+  "Doc": "cap",
+  "Etichetta": "Economie: trasporti e noli (€/ora)",
+  "Gruppo": "9. Capitolato: economie",
+  "Mostra": "",
+  "Nome": "Economia_trasporti_noli",
+  "Nota": "",
+  "Opzioni": [],
+  "Tipo": "importo"
+ },
+ {
+  "Doc": "cap",
+  "Etichetta": "Economie: spese generali e utile (%)",
+  "Gruppo": "9. Capitolato: economie",
+  "Mostra": "",
+  "Nome": "Economia_spese_generali_perc",
+  "Nota": "",
+  "Opzioni": [],
+  "Tipo": "percentuale"
+ }
+]

@@ -1,0 +1,648 @@
+[
+ {
+  "Campi": [
+   {
+    "Doc": "atti",
+    "Etichetta": "Numero",
+    "Gruppo": "Atto",
+    "Nome": "Atto_numero",
+    "Nota": "Progressivo",
+    "Opzioni": [],
+    "Tipo": "calcolato"
+   },
+   {
+    "Doc": "atti",
+    "Etichetta": "Data",
+    "Gruppo": "Atto",
+    "Nome": "Atto_data",
+    "Nota": "",
+    "Opzioni": [],
+    "Tipo": "data"
+   },
+   {
+    "Doc": "atti",
+    "Etichetta": "Oggetto",
+    "Gruppo": "Atto",
+    "Nome": "Atto_oggetto",
+    "Nota": "",
+    "Opzioni": [],
+    "Tipo": "testo"
+   },
+   {
+    "Doc": "atti",
+    "Etichetta": "Disposizioni impartite all'Appaltatore",
+    "Gruppo": "Atto",
+    "Nome": "Atto_testo",
+    "Nota": "",
+    "Opzioni": [],
+    "Tipo": "testo_lungo"
+   },
+   {
+    "Doc": "atti",
+    "Etichetta": "Termine per l'esecuzione",
+    "Gruppo": "Atto",
+    "Nome": "Atto_termine",
+    "Nota": "",
+    "Opzioni": [],
+    "Tipo": "testo"
+   }
+  ],
+  "Cartella": "03 Ordini di servizio",
+  "Codice": "OdS",
+  "Modello": "MOD_ ordine di servizio.docx",
+  "Nome": "Ordine di servizio",
+  "Nota": "",
+  "Numerato": true,
+  "Prefisso": "OdS"
+ },
+ {
+  "Campi": [
+   {
+    "Doc": "atti",
+    "Etichetta": "Data della consegna",
+    "Gruppo": "Atto",
+    "Nome": "Atto_data",
+    "Nota": "Diventa la data di consegna dell'appalto",
+    "Opzioni": [],
+    "Tipo": "data"
+   },
+   {
+    "Doc": "atti",
+    "Etichetta": "Presenti",
+    "Gruppo": "Atto",
+    "Nome": "Atto_presenti",
+    "Nota": "",
+    "Opzioni": [],
+    "Tipo": "testo_lungo"
+   },
+   {
+    "Doc": "atti",
+    "Etichetta": "Annotazioni",
+    "Gruppo": "Atto",
+    "Nome": "Atto_testo",
+    "Nota": "",
+    "Opzioni": [],
+    "Tipo": "testo_lungo"
+   }
+  ],
+  "Cartella": "04 Verbali",
+  "Codice": "VC",
+  "Modello": "MOD_ verbale di consegna.docx",
+  "Nome": "Verbale di consegna dei lavori",
+  "Nota": "",
+  "Numerato": false,
+  "Prefisso": "Verbale consegna"
+ },
+ {
+  "Campi": [
+   {
+    "Doc": "atti",
+    "Etichetta": "Numero",
+    "Gruppo": "Atto",
+    "Nome": "Atto_numero",
+    "Nota": "Progressivo",
+    "Opzioni": [],
+    "Tipo": "calcolato"
+   },
+   {
+    "Doc": "atti",
+    "Etichetta": "Data della sospensione",
+    "Gruppo": "Atto",
+    "Nome": "Atto_data",
+    "Nota": "",
+    "Opzioni": [],
+    "Tipo": "data"
+   },
+   {
+    "Doc": "atti",
+    "Etichetta": "Presenti",
+    "Gruppo": "Atto",
+    "Nome": "Atto_presenti",
+    "Nota": "",
+    "Opzioni": [],
+    "Tipo": "testo_lungo"
+   },
+   {
+    "Doc": "atti",
+    "Etichetta": "Ragioni della sospensione",
+    "Gruppo": "Atto",
+    "Nome": "Atto_motivo",
+    "Nota": "",
+    "Opzioni": [],
+    "Tipo": "testo_lungo"
+   },
+   {
+    "Doc": "atti",
+    "Etichetta": "Stato dei lavori al momento della sospensione",
+    "Gruppo": "Atto",
+    "Nome": "Atto_stato_lavori",
+    "Nota": "",
+    "Opzioni": [],
+    "Tipo": "testo_lungo"
+   },
+   {
+    "Doc": "atti",
+    "Etichetta": "Cautele adottate e mezzi che restano in cantiere",
+    "Gruppo": "Atto",
+    "Nome": "Atto_cautele",
+    "Nota": "",
+    "Opzioni": [],
+    "Tipo": "testo_lungo"
+   }
+  ],
+  "Cartella": "04 Verbali",
+  "Codice": "VS",
+  "Modello": "MOD_ verbale di sospensione.docx",
+  "Nome": "Verbale di sospensione dei lavori",
+  "Nota": "",
+  "Numerato": true,
+  "Prefisso": "Verbale sospensione"
+ },
+ {
+  "Campi": [
+   {
+    "Doc": "atti",
+    "Etichetta": "Numero",
+    "Gruppo": "Atto",
+    "Nome": "Atto_numero",
+    "Nota": "Uguale alla sospensione chiusa",
+    "Opzioni": [],
+    "Tipo": "calcolato"
+   },
+   {
+    "Doc": "atti",
+    "Etichetta": "Data della ripresa",
+    "Gruppo": "Atto",
+    "Nome": "Atto_data",
+    "Nota": "",
+    "Opzioni": [],
+    "Tipo": "data"
+   },
+   {
+    "Doc": "atti",
+    "Etichetta": "Presenti",
+    "Gruppo": "Atto",
+    "Nome": "Atto_presenti",
+    "Nota": "",
+    "Opzioni": [],
+    "Tipo": "testo_lungo"
+   },
+   {
+    "Doc": "atti",
+    "Etichetta": "Data della sospensione",
+    "Gruppo": "Atto",
+    "Nome": "Atto_data_sospensione",
+    "Nota": "Dal verbale di sospensione",
+    "Opzioni": [],
+    "Tipo": "calcolato"
+   },
+   {
+    "Doc": "atti",
+    "Etichetta": "Giorni di sospensione",
+    "Gruppo": "Atto",
+    "Nome": "Atto_giorni_sospensione",
+    "Nota": "",
+    "Opzioni": [],
+    "Tipo": "calcolato"
+   },
+   {
+    "Doc": "atti",
+    "Etichetta": "Annotazioni",
+    "Gruppo": "Atto",
+    "Nome": "Atto_testo",
+    "Nota": "",
+    "Opzioni": [],
+    "Tipo": "testo_lungo"
+   }
+  ],
+  "Cartella": "04 Verbali",
+  "Codice": "VR",
+  "Modello": "MOD_ verbale di ripresa.docx",
+  "Nome": "Verbale di ripresa dei lavori",
+  "Nota": "",
+  "Numerato": true,
+  "Prefisso": "Verbale ripresa"
+ },
+ {
+  "Campi": [
+   {
+    "Doc": "atti",
+    "Etichetta": "Numero",
+    "Gruppo": "Atto",
+    "Nome": "Atto_numero",
+    "Nota": "Progressivo",
+    "Opzioni": [],
+    "Tipo": "calcolato"
+   },
+   {
+    "Doc": "atti",
+    "Etichetta": "Data",
+    "Gruppo": "Atto",
+    "Nome": "Atto_data",
+    "Nota": "",
+    "Opzioni": [],
+    "Tipo": "data"
+   },
+   {
+    "Doc": "atti",
+    "Etichetta": "Lavori eseguiti a tutto il",
+    "Gruppo": "Atto",
+    "Nome": "Atto_data_lavori",
+    "Nota": "",
+    "Opzioni": [],
+    "Tipo": "data"
+   },
+   {
+    "Doc": "atti",
+    "Etichetta": "Lavorazioni eseguite (sintesi)",
+    "Gruppo": "Atto",
+    "Nome": "Atto_testo",
+    "Nota": "",
+    "Opzioni": [],
+    "Tipo": "testo_lungo"
+   },
+   {
+    "Doc": "atti",
+    "Etichetta": "Importo dei lavori eseguiti a tutto il presente SAL (euro)",
+    "Gruppo": "Atto",
+    "Nome": "Atto_importo_progressivo",
+    "Nota": "",
+    "Opzioni": [],
+    "Tipo": "importo"
+   },
+   {
+    "Doc": "atti",
+    "Etichetta": "A dedurre: SAL precedenti (euro)",
+    "Gruppo": "Atto",
+    "Nome": "Atto_importo_precedenti",
+    "Nota": "",
+    "Opzioni": [],
+    "Tipo": "calcolato"
+   },
+   {
+    "Doc": "atti",
+    "Etichetta": "Importo del presente SAL (euro)",
+    "Gruppo": "Atto",
+    "Nome": "Atto_importo_sal",
+    "Nota": "",
+    "Opzioni": [],
+    "Tipo": "calcolato"
+   },
+   {
+    "Doc": "atti",
+    "Etichetta": "Detrazioni: recupero anticipo, penali, altro (euro)",
+    "Gruppo": "Atto",
+    "Nome": "Atto_detrazioni",
+    "Nota": "",
+    "Opzioni": [],
+    "Tipo": "importo"
+   },
+   {
+    "Doc": "atti",
+    "Etichetta": "Importo da pagare, oltre IVA (euro)",
+    "Gruppo": "Atto",
+    "Nome": "Atto_importo_pagare",
+    "Nota": "",
+    "Opzioni": [],
+    "Tipo": "calcolato"
+   },
+   {
+    "Doc": "atti",
+    "Etichetta": "Importo da pagare in lettere",
+    "Gruppo": "Atto",
+    "Nome": "Atto_importo_pagare_lettere",
+    "Nota": "",
+    "Opzioni": [],
+    "Tipo": "calcolato"
+   }
+  ],
+  "Cartella": "05 Contabilita",
+  "Codice": "SAL",
+  "Modello": "MOD_ SAL.docx",
+  "Nome": "Stato di avanzamento lavori e certificato di pagamento",
+  "Nota": "",
+  "Numerato": true,
+  "Prefisso": "SAL"
+ },
+ {
+  "Campi": [
+   {
+    "Doc": "atti",
+    "Etichetta": "Data del certificato",
+    "Gruppo": "Atto",
+    "Nome": "Atto_data",
+    "Nota": "",
+    "Opzioni": [],
+    "Tipo": "data"
+   },
+   {
+    "Doc": "atti",
+    "Etichetta": "Data di effettiva ultimazione",
+    "Gruppo": "Atto",
+    "Nome": "Atto_data_ultimazione",
+    "Nota": "Diventa la data di ultimazione dell'appalto",
+    "Opzioni": [],
+    "Tipo": "data"
+   },
+   {
+    "Doc": "atti",
+    "Etichetta": "Presenti",
+    "Gruppo": "Atto",
+    "Nome": "Atto_presenti",
+    "Nota": "",
+    "Opzioni": [],
+    "Tipo": "testo_lungo"
+   },
+   {
+    "Doc": "atti",
+    "Etichetta": "Rispetto del termine",
+    "Gruppo": "Atto",
+    "Nome": "Atto_esito_tempi",
+    "Nota": "",
+    "Opzioni": [],
+    "Tipo": "calcolato"
+   },
+   {
+    "Doc": "atti",
+    "Etichetta": "Penale maturata (euro)",
+    "Gruppo": "Atto",
+    "Nome": "Atto_penale",
+    "Nota": "",
+    "Opzioni": [],
+    "Tipo": "calcolato"
+   },
+   {
+    "Doc": "atti",
+    "Etichetta": "Lavorazioni di piccola entità da completare",
+    "Gruppo": "Atto",
+    "Nome": "Atto_lavori_minori",
+    "Nota": "",
+    "Opzioni": [],
+    "Tipo": "testo_lungo"
+   },
+   {
+    "Doc": "atti",
+    "Etichetta": "Termine per completarle",
+    "Gruppo": "Atto",
+    "Nome": "Atto_termine_minori",
+    "Nota": "",
+    "Opzioni": [],
+    "Tipo": "testo"
+   }
+  ],
+  "Cartella": "04 Verbali",
+  "Codice": "VU",
+  "Modello": "MOD_ certificato di ultimazione.docx",
+  "Nome": "Certificato di ultimazione dei lavori",
+  "Nota": "",
+  "Numerato": false,
+  "Prefisso": "Certificato ultimazione"
+ },
+ {
+  "Campi": [
+   {
+    "Doc": "atti",
+    "Etichetta": "Data del certificato",
+    "Gruppo": "Atto",
+    "Nome": "Atto_data",
+    "Nota": "",
+    "Opzioni": [],
+    "Tipo": "data"
+   },
+   {
+    "Doc": "atti",
+    "Etichetta": "Data della visita di controllo",
+    "Gruppo": "Atto",
+    "Nome": "Atto_visita_data",
+    "Nota": "",
+    "Opzioni": [],
+    "Tipo": "data"
+   },
+   {
+    "Doc": "atti",
+    "Etichetta": "Presenti alla visita",
+    "Gruppo": "Atto",
+    "Nome": "Atto_presenti",
+    "Nota": "",
+    "Opzioni": [],
+    "Tipo": "testo_lungo"
+   },
+   {
+    "Doc": "atti",
+    "Etichetta": "SAL emessi",
+    "Gruppo": "Atto",
+    "Nome": "Atto_sal_emessi",
+    "Nota": "",
+    "Opzioni": [],
+    "Tipo": "calcolato"
+   },
+   {
+    "Doc": "atti",
+    "Etichetta": "Esito della visita e osservazioni",
+    "Gruppo": "Atto",
+    "Nome": "Atto_testo",
+    "Nota": "",
+    "Opzioni": [],
+    "Tipo": "testo_lungo"
+   },
+   {
+    "Doc": "atti",
+    "Etichetta": "Importo finale dei lavori (euro)",
+    "Gruppo": "Atto",
+    "Nome": "Atto_importo_finale",
+    "Nota": "Proposto: importo a corpo",
+    "Opzioni": [],
+    "Tipo": "importo"
+   },
+   {
+    "Doc": "atti",
+    "Etichetta": "A dedurre: acconti pagati (euro)",
+    "Gruppo": "Atto",
+    "Nome": "Atto_acconti",
+    "Nota": "Proposto: somma dei SAL; aggiungere l'eventuale anticipo",
+    "Opzioni": [],
+    "Tipo": "importo"
+   },
+   {
+    "Doc": "atti",
+    "Etichetta": "A dedurre: penali (euro)",
+    "Gruppo": "Atto",
+    "Nome": "Atto_penali",
+    "Nota": "Proposto: penale del certificato di ultimazione",
+    "Opzioni": [],
+    "Tipo": "importo"
+   },
+   {
+    "Doc": "atti",
+    "Etichetta": "Credito residuo dell'Appaltatore, oltre IVA (euro)",
+    "Gruppo": "Atto",
+    "Nome": "Atto_credito",
+    "Nota": "",
+    "Opzioni": [],
+    "Tipo": "calcolato"
+   },
+   {
+    "Doc": "atti",
+    "Etichetta": "Credito residuo in lettere",
+    "Gruppo": "Atto",
+    "Nome": "Atto_credito_lettere",
+    "Nota": "",
+    "Opzioni": [],
+    "Tipo": "calcolato"
+   }
+  ],
+  "Cartella": "06 Collaudo",
+  "Codice": "CRE",
+  "Modello": "MOD_ certificato di regolare esecuzione.docx",
+  "Nome": "Certificato di regolare esecuzione",
+  "Nota": "",
+  "Numerato": false,
+  "Prefisso": "Certificato regolare esecuzione"
+ },
+ {
+  "Campi": [
+   {
+    "Doc": "atti",
+    "Etichetta": "Data della relazione",
+    "Gruppo": "Atto",
+    "Nome": "Atto_data",
+    "Nota": "",
+    "Opzioni": [],
+    "Tipo": "data"
+   },
+   {
+    "Doc": "atti",
+    "Etichetta": "Area occupata (via, civico, zona)",
+    "Gruppo": "Atto",
+    "Nome": "OSP_luogo",
+    "Nota": "es. via Roma 10, su zona strada",
+    "Opzioni": [],
+    "Tipo": "testo"
+   },
+   {
+    "Doc": "atti",
+    "Etichetta": "Tariffa del canone (euro/mq/giorno)",
+    "Gruppo": "Atto",
+    "Nome": "OSP_tariffa",
+    "Nota": "Facoltativa: solo per stimare il canone",
+    "Opzioni": [],
+    "Tipo": "importo"
+   },
+   {
+    "Doc": "atti",
+    "Etichetta": "Fasi dell'occupazione (frase introduttiva)",
+    "Gruppo": "Atto",
+    "Nome": "OSP_fasi",
+    "Nota": "",
+    "Opzioni": [],
+    "Tipo": "calcolato"
+   },
+   {
+    "Doc": "atti",
+    "Etichetta": "Numero delle fasi",
+    "Gruppo": "Atto",
+    "Nome": "OSP_fasi_n",
+    "Nota": "",
+    "Opzioni": [],
+    "Tipo": "calcolato"
+   },
+   {
+    "Doc": "atti",
+    "Etichetta": "Inizio dell'occupazione (prima fase)",
+    "Gruppo": "Atto",
+    "Nome": "OSP_dal",
+    "Nota": "",
+    "Opzioni": [],
+    "Tipo": "calcolato"
+   },
+   {
+    "Doc": "atti",
+    "Etichetta": "Fine dell'occupazione (ultima fase)",
+    "Gruppo": "Atto",
+    "Nome": "OSP_al",
+    "Nota": "",
+    "Opzioni": [],
+    "Tipo": "calcolato"
+   },
+   {
+    "Doc": "atti",
+    "Etichetta": "Giorni consecutivi complessivi",
+    "Gruppo": "Atto",
+    "Nome": "OSP_giorni",
+    "Nota": "",
+    "Opzioni": [],
+    "Tipo": "calcolato"
+   },
+   {
+    "Doc": "atti",
+    "Etichetta": "Somma dei giorni delle fasi",
+    "Gruppo": "Atto",
+    "Nome": "OSP_giorni_fasi",
+    "Nota": "",
+    "Opzioni": [],
+    "Tipo": "calcolato"
+   },
+   {
+    "Doc": "atti",
+    "Etichetta": "Superficie massima occupata (mq)",
+    "Gruppo": "Atto",
+    "Nome": "OSP_mq_max",
+    "Nota": "",
+    "Opzioni": [],
+    "Tipo": "calcolato"
+   },
+   {
+    "Doc": "atti",
+    "Etichetta": "Superficie massima occupata (mq)",
+    "Gruppo": "Atto",
+    "Nome": "OSP_totale_mq",
+    "Nota": "",
+    "Opzioni": [],
+    "Tipo": "calcolato"
+   },
+   {
+    "Doc": "atti",
+    "Etichetta": "Totale mq x giorni",
+    "Gruppo": "Atto",
+    "Nome": "OSP_mq_giorni",
+    "Nota": "",
+    "Opzioni": [],
+    "Tipo": "calcolato"
+   },
+   {
+    "Doc": "atti",
+    "Etichetta": "Canone stimato (euro)",
+    "Gruppo": "Atto",
+    "Nome": "OSP_canone",
+    "Nota": "",
+    "Opzioni": [],
+    "Tipo": "calcolato"
+   },
+   {
+    "Doc": "atti",
+    "Etichetta": "Descrizione dei lavori",
+    "Gruppo": "Atto",
+    "Nome": "OSP_lavori",
+    "Nota": "Proposta dalla scheda appalto",
+    "Opzioni": [],
+    "Tipo": "testo_lungo"
+   },
+   {
+    "Doc": "atti",
+    "Etichetta": "Prime indicazioni di sicurezza",
+    "Gruppo": "Atto",
+    "Nome": "OSP_sicurezza",
+    "Nota": "",
+    "Opzioni": [],
+    "Tipo": "testo_lungo"
+   }
+  ],
+  "Cartella": "07 Pratiche",
+  "Codice": "OSP",
+  "Modello": "MOD_ relazione OSP.docx",
+  "Nome": "Relazione asseverata per occupazione di suolo pubblico",
+  "Nota": "Assevera il Tecnico delle pratiche della scheda (Professionisti e ruoli); se non è assegnato, il Direttore dei lavori.",
+  "Numerato": false,
+  "Prefisso": "Relazione OSP"
+ }
+]
