@@ -39,7 +39,7 @@ Se usi già Relazioni Scientifiche, il manifest va nella stessa cartella `wef`, 
 
 Su Windows c'è già la versione completa (VSTO). Se vuoi provare anche questa:
 
-1. Metti `manifest.xml` in una cartella condivisa, ad esempio `\\DESKTOP-4H670LG\Install\GestioneAppaltiWeb`.
+1. Metti `manifest.xml` in una cartella condivisa, ad esempio `\\HP-DESKTOP\Install\GestioneAppaltiWeb`.
 2. Word → **File → Opzioni → Centro protezione → Impostazioni Centro protezione → Cataloghi componenti
    aggiuntivi attendibili**: aggiungi il percorso della cartella, spunta **Mostra nel menu**, OK.
 3. Riavvia Word: **Home → Componenti aggiuntivi → Altri componenti aggiuntivi → CARTELLA CONDIVISA**.
