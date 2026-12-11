@@ -326,6 +326,76 @@
   "Tipo": "calcolato"
  },
  {
+  "Doc": "con",
+  "Etichetta": "Contratto: amministratore con luogo e data di nascita",
+  "Gruppo": "0. Testi calcolati",
+  "Mostra": "",
+  "Nome": "Amm_nome_nascita",
+  "Nota": "",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con",
+  "Etichetta": "Contratto: Comune, indirizzo e dati catastali dell'immobile",
+  "Gruppo": "0. Testi calcolati",
+  "Mostra": "",
+  "Nome": "Clausola_immobile",
+  "Nota": "",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con",
+  "Etichetta": "Contratto: titolo edilizio o attività edilizia libera",
+  "Gruppo": "0. Testi calcolati",
+  "Mostra": "",
+  "Nome": "Clausola_titolo",
+  "Nota": "",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con",
+  "Etichetta": "Contratto: patente a crediti o attestazione SOA",
+  "Gruppo": "0. Testi calcolati",
+  "Mostra": "",
+  "Nome": "Clausola_patente",
+  "Nota": "",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con",
+  "Etichetta": "Contratto: Coordinatore per la sicurezza e Responsabile dei lavori",
+  "Gruppo": "0. Testi calcolati",
+  "Mostra": "",
+  "Nome": "Clausola_coordinamento",
+  "Nota": "",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con",
+  "Etichetta": "Contratto: beni del Committente",
+  "Gruppo": "0. Testi calcolati",
+  "Mostra": "",
+  "Nome": "Clausola_beni",
+  "Nota": "",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con",
+  "Etichetta": "Contratto: garanzia fideiussoria",
+  "Gruppo": "0. Testi calcolati",
+  "Mostra": "",
+  "Nome": "Clausola_fideiussione",
+  "Nota": "",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
   "Doc": "con,cap",
   "Etichetta": "Ragione sociale",
   "Gruppo": "2. Appaltatore",
@@ -420,11 +490,11 @@
  },
  {
   "Doc": "con",
-  "Etichetta": "Patente a crediti n.",
+  "Etichetta": "Patente a crediti n. (oppure attestazione SOA)",
   "Gruppo": "2. Appaltatore",
   "Mostra": "",
   "Nome": "App_patente_numero",
-  "Nota": "",
+  "Nota": "Per l'attestazione SOA scrivere ad es. \"SOA n. 1234/56/00, categoria OG1, classifica III\"",
   "Opzioni": [],
   "Tipo": "testo"
  },
@@ -515,6 +585,16 @@
  },
  {
   "Doc": "con",
+  "Etichetta": "Dati catastali dell'immobile (facoltativo)",
+  "Gruppo": "3. Immobile e lavori",
+  "Mostra": "",
+  "Nome": "Immobile_catasto",
+  "Nota": "Es. \"foglio 12, particella 345\"; vuoto: non compaiono nel contratto",
+  "Opzioni": [],
+  "Tipo": "testo"
+ },
+ {
+  "Doc": "con",
   "Etichetta": "Titolo edilizio",
   "Gruppo": "3. Immobile e lavori",
   "Mostra": "",
@@ -558,6 +638,16 @@
   "Nota": "",
   "Opzioni": [],
   "Tipo": "testo"
+ },
+ {
+  "Doc": "con",
+  "Etichetta": "Beni e servizi del Committente a disposizione dell'Appaltatore (facoltativo)",
+  "Gruppo": "3. Immobile e lavori",
+  "Mostra": "",
+  "Nome": "Beni_committente",
+  "Nota": "Es. \"locale cantina per il deposito dei materiali, accesso dal cortile\"; con le modalità d'uso",
+  "Opzioni": [],
+  "Tipo": "testo_lungo"
  },
  {
   "Doc": "con",
@@ -744,6 +834,16 @@
  },
  {
   "Doc": "con",
+  "Etichetta": "Garanzia fideiussoria (% del corrispettivo, facoltativa)",
+  "Gruppo": "4. Importi e pagamenti",
+  "Mostra": "",
+  "Nome": "Fideiussione_perc",
+  "Nota": "Vuoto: nessuna fideiussione",
+  "Opzioni": [],
+  "Tipo": "percentuale"
+ },
+ {
+  "Doc": "con",
   "Etichetta": "Consegna dei lavori entro giorni dalla firma",
   "Gruppo": "5. Tempi e penali",
   "Mostra": "",
@@ -842,6 +942,36 @@
   "Mostra": "",
   "Nome": "DURC_termine_giorni",
   "Nota": "",
+  "Opzioni": [],
+  "Tipo": "giorni"
+ },
+ {
+  "Doc": "con",
+  "Etichetta": "Termine per conformarsi alla diffida del Committente (giorni)",
+  "Gruppo": "5. Tempi e penali",
+  "Mostra": "",
+  "Nome": "Diffida_giorni",
+  "Nota": "Art. 1662 c.c.; es. 15",
+  "Opzioni": [],
+  "Tipo": "giorni"
+ },
+ {
+  "Doc": "con",
+  "Etichetta": "Recesso del Committente: preavviso (giorni)",
+  "Gruppo": "5. Tempi e penali",
+  "Mostra": "",
+  "Nome": "Recesso_preavviso_giorni",
+  "Nota": "Art. 1671 c.c.; es. 15",
+  "Opzioni": [],
+  "Tipo": "giorni"
+ },
+ {
+  "Doc": "con",
+  "Etichetta": "Rilascio del cantiere dopo il recesso (giorni)",
+  "Gruppo": "5. Tempi e penali",
+  "Mostra": "",
+  "Nome": "Cantiere_rilascio_giorni",
+  "Nota": "Es. 10",
   "Opzioni": [],
   "Tipo": "giorni"
  },

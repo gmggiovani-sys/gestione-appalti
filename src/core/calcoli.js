@@ -102,6 +102,7 @@ export function scheda(campi, atti = [], voci = []) {
   v.Amm_nato = Genere.femminile(g("Amm_genere"), "", g("Amm_nome")) ? "nata" : "nato";
   v.App_LR_nato = Genere.femminile(g("App_LR_genere"), "", g("App_LR_nome")) ? "nata" : "nato";
   v.Committente_estesa = committenteEsteso(g, condominio);
+  clausoleContratto(v, g, conCse);
 
   // Dagli atti: consegna, sospensioni, ultimazione
   atti = atti || [];
@@ -114,6 +115,42 @@ export function scheda(campi, atti = [], voci = []) {
   const t = termine(v, sosp);
   v.Termine_ultimazione = t ? F.data(t) : "";
   return v;
+}
+
+// Testi del contratto che dipendono dalle scelte della scheda (allineamento al contratto tipo della Camera di Commercio)
+function clausoleContratto(v, g, conCse) {
+  const o = x => x || "___";
+  let nasc = "";
+  if (g("Amm_luogo_nascita")) nasc += " a " + g("Amm_luogo_nascita");
+  if (g("Amm_data_nascita")) nasc += " il " + g("Amm_data_nascita");
+  v.Amm_nome_nascita = g("Amm_nome") ? g("Amm_nome") + (nasc ? ", " + g("Amm_nato") + nasc : "") : "";
+  v.Clausola_immobile = o(g("Immobile_comune")) + ", " + o(g("Immobile_indirizzo")) + (g("Immobile_catasto") ? ", identificato al Catasto " + g("Immobile_catasto") : "");
+  v.Clausola_titolo = g("Titolo_tipo").toLowerCase() === "attività edilizia libera"
+    ? "i lavori rientrano nell'attività edilizia libera (art. 6 del D.P.R. 380/2001) e non richiedono un titolo abilitativo edilizio"
+    : "per i lavori è stato presentato il titolo abilitativo edilizio " + o(g("Titolo_tipo")) + " n. " + o(g("Titolo_numero")) +
+      " del " + o(g("Titolo_data")) + " presso il Comune di " + o(g("Titolo_comune"));
+  const pat = g("App_patente_numero");
+  v.Clausola_patente = /soa/i.test(pat)
+    ? "di essere in possesso dell'attestazione " + pat + ", in luogo della patente a crediti (art. 27, comma 15, D.Lgs. 81/2008)"
+    : "di essere titolare della patente a crediti n. " + o(pat) + " con punteggio non inferiore a 15 crediti (art. 27 D.Lgs. 81/2008)";
+  let coord = conCse
+    ? "Ricorrendo i presupposti dell'art. 90, commi 3 e 4, del D.Lgs. 81/2008, il Coordinatore per la progettazione e per l'esecuzione dei lavori è " +
+      g("CSE_nome") + "; le variazioni e i subappalti sono comunicati anche al Coordinatore, per quanto di sua competenza."
+    : "Non essendo prevista la presenza di più imprese esecutrici, non è designato il Coordinatore per la sicurezza (art. 90, commi 3 e 4, " +
+      "del D.Lgs. 81/2008); l'Appaltatore comunica preventivamente per iscritto l'eventuale intervento di altre imprese, anche in subappalto, " +
+      "che comporta la designazione dei coordinatori (art. 90, comma 5).";
+  if (g("RL_nome"))
+    coord += " Il Responsabile dei lavori (art. 89, comma 1, lett. c, D.Lgs. 81/2008) è " + g("RL_nome") + (g("RL_qualita") ? ", " + g("RL_qualita") : "") + ".";
+  v.Clausola_coordinamento = coord;
+  v.Clausola_beni = g("Beni_committente")
+    ? "L'Appaltatore può inoltre utilizzare i seguenti beni e servizi del Committente, con le modalità indicate: " + g("Beni_committente").replace(/[.; ]+$/, "") +
+      ". Tali beni sono utilizzati nella misura strettamente necessaria all'esecuzione dei lavori e nel rispetto della normativa vigente."
+    : "L'Appaltatore utilizza i beni del Committente solo nella misura strettamente necessaria all'esecuzione dei lavori e nel rispetto della normativa vigente.";
+  const fid = F.provaImporto(g("Fideiussione_perc"));
+  v.Clausola_fideiussione = fid != null && fid > 0
+    ? "A garanzia dell'esatto adempimento l'Appaltatore costituisce, alla firma del contratto, una fideiussione bancaria o assicurativa pari al " +
+      imp(fid).replace(",00", "") + "% del corrispettivo, svincolata all'approvazione del certificato di regolare esecuzione."
+    : "Non è richiesta la costituzione di una garanzia fideiussoria.";
 }
 
 function clausole(v, g, corpo, misura, rate) {
