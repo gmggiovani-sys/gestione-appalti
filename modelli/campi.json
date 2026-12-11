@@ -366,8 +366,8 @@
   "Tipo": "calcolato"
  },
  {
-  "Doc": "con",
-  "Etichetta": "Contratto: Coordinatore per la sicurezza e Responsabile dei lavori",
+  "Doc": "con,cap",
+  "Etichetta": "Contratto e Capitolato II.8: Coordinatore per la sicurezza e Responsabile dei lavori",
   "Gruppo": "0. Testi calcolati",
   "Mostra": "",
   "Nome": "Clausola_coordinamento",
