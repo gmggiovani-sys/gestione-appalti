@@ -1,6 +1,7 @@
 // Dati di un appalto: stessa struttura dell'appalto.json della versione Windows,
 // così si può importare ed esportare tra le due versioni.
-//   { Codice, Nome, Creato, Campi:[{Nome,Testo}], Atti:[…], Voci:[…], Professionisti:[{Id,Dati:[…]}], Ruoli:[{Nome,Testo}] }
+//   { Codice, Nome, Creato, Campi:[{Nome,Testo}], Atti:[…], Voci:[…], Professionisti:[{Id,Dati:[…]}], Ruoli:[{Nome,Testo}],
+//     Allegati:[{Codice,Testo,Incluso,File}] }
 // La versione web aggiunge: Id (identifica l'appalto tra documenti diversi) e Salvato (data e ora dell'ultima modifica).
 
 import { provaImporto, provaData, r2 } from "./formati.js";
@@ -14,7 +15,7 @@ export function nuovoId() {
 export function nuovo(codice, nome) {
   return {
     Codice: codice || "", Nome: nome || "", Creato: new Date().toISOString().slice(0, 10),
-    Campi: [], Atti: [], Voci: [], Professionisti: [], Ruoli: [],
+    Campi: [], Atti: [], Voci: [], Professionisti: [], Ruoli: [], Allegati: [],
     Id: nuovoId(), Salvato: new Date().toISOString(),
   };
 }
@@ -22,7 +23,8 @@ export function nuovo(codice, nome) {
 // completa un oggetto letto da JSON (versione Windows o documenti precedenti)
 export function normalizza(a) {
   a = a || {};
-  for (const k of ["Campi", "Atti", "Voci", "Professionisti", "Ruoli"]) if (!Array.isArray(a[k])) a[k] = [];
+  for (const k of ["Campi", "Atti", "Voci", "Professionisti", "Ruoli", "Allegati"]) if (!Array.isArray(a[k])) a[k] = [];
+  a.Allegati = a.Allegati.filter(Boolean).map(x => ({ Codice: x.Codice || "", Testo: x.Testo || "", Incluso: !!x.Incluso, File: (x.File || "").replace(/\\/g, "/") }));
   for (const p of a.Professionisti) { if (!Array.isArray(p.Dati)) p.Dati = []; if (!p.Id) p.Id = nuovoId(); }
   for (const x of a.Atti) { if (!Array.isArray(x.Dati)) x.Dati = []; x.Numero = Number(x.Numero) || 0; x.Definitivo = !!x.Definitivo; x.File = (x.File || "").replace(/\\/g, "/"); }
   // appalti della versione Windows: Id stabile ricavato da codice e data di creazione (stesso appalto, stesso Id)
@@ -89,6 +91,7 @@ export function perWindows(a) {
     Voci: (a.Voci || []).map(voce),
     Professionisti: (a.Professionisti || []).map(p => ({ Id: p.Id, Dati: val(p.Dati) })),
     Ruoli: val(a.Ruoli),
+    Allegati: (a.Allegati || []).map(x => ({ Codice: x.Codice || "", Testo: x.Testo || "", Incluso: !!x.Incluso, File: (x.File || "").replace(/\//g, "\\") })),
     Id: a.Id, Salvato: a.Salvato,
   };
 }

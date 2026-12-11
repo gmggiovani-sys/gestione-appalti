@@ -397,6 +397,16 @@
  },
  {
   "Doc": "con,cap",
+  "Etichetta": "Contratto art. 20 e Capitolato II.11: elenco degli allegati",
+  "Gruppo": "0. Testi calcolati",
+  "Mostra": "",
+  "Nome": "Allegati_elenco",
+  "Nota": "Dalla pagina Allegati della scheda",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "con,cap",
   "Etichetta": "Ragione sociale",
   "Gruppo": "2. Appaltatore",
   "Mostra": "",

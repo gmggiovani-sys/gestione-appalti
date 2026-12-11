@@ -3,6 +3,7 @@
 import * as F from "./formati.js";
 import * as Osp from "./osp.js";
 import * as Calcoli from "./calcoli.js";
+import * as Allegati from "./allegati.js";
 import { attoGet, dataAtto, comeOggetto, valori, importoVoce, get } from "./appalto.js";
 
 // campi della scheda "fotografati" nell'atto alla sua data
@@ -78,7 +79,7 @@ export function datiProposti(a, def) {
 // scheda calcolata come se l'atto fosse già registrato
 export function schedaConAtto(a, def, numero, dati, precedenti) {
   const provv = { Tipo: def.Codice, Numero: numero, Data: dati.Atto_data || "", Dati: Object.keys(dati).map(k => ({ Nome: k, Testo: dati[k] })) };
-  return Calcoli.scheda(valori(a), (precedenti || a.Atti).concat([provv]), a.Voci);
+  return Calcoli.scheda(valori(a), (precedenti || a.Atti).concat([provv]), a.Voci, a.Allegati);
 }
 
 // nome suggerito per il documento (come nella versione Windows)
@@ -116,7 +117,7 @@ export function ordinati(a) {
 export function controlla(a, catalogo) {
   const out = [];
   const add = (livello, dove, campo, valore, atteso, nota) => out.push({ livello, dove, campo, valore: valore || "", atteso: atteso || "", nota });
-  const s = Calcoli.scheda(valori(a), a.Atti, a.Voci);
+  const s = Calcoli.scheda(valori(a), a.Atti, a.Voci, a.Allegati);
   const g = n => (s[n] ?? "").toString().trim();
   const etichetta = n => (catalogo.campi.find(c => c.Nome === n) || {}).Etichetta || n;
 
@@ -139,6 +140,7 @@ export function controlla(a, catalogo) {
   if (imp !== null && oneri !== null && oneri > imp)
     add("Errore", "Scheda appalto", "Oneri della sicurezza", g("Oneri_sicurezza"), g("Importo_lavori"), "Superiori all'importo dei lavori: gli oneri sono compresi nell'importo");
 
+  for (const c of Allegati.controlla(a.Allegati, g)) add("Avviso", "Scheda appalto – Allegati", c.voce, "", "", c.nota);
   if (!a.Voci.length) add("Avviso", "Scheda appalto", "Capitolato: voci (Capo III)", "(nessuna)", "", "Nessuna voce: il Capo III del Capitolato resta quello del modello e l'importo è scritto a mano");
   a.Voci.forEach((v, i) => {
     const art = "Art. III." + (i + 1) + " " + (v.Titolo || "");

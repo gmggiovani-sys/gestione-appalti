@@ -8,6 +8,7 @@ import * as Rubrica from "../core/rubrica.js";
 import { RUOLI } from "../core/professionisti.js";
 import { sezioneVoci } from "./voci.js";
 import { sezioneProfessionisti } from "./professionisti.js";
+import { sezioneAllegati } from "./allegati.js";
 
 const prefissiRuoli = RUOLI.map(r => r.Prefisso);
 const diRuolo = d => prefissiRuoli.some(p => (d.Nome || "").startsWith(p));
@@ -37,7 +38,7 @@ export function mostra(box) {
       h("input", { type: "text", value: a.Nome, oninput: e => { a.Nome = e.target.value; salvaPresto(); avvisa(); } }))));
 
   const ricalcola = () => {
-    const v = Calcoli.scheda(A.valori(a), a.Atti, a.Voci);
+    const v = Calcoli.scheda(A.valori(a), a.Atti, a.Voci, a.Allegati);
     const sv = box.querySelector(".voci"); if (sv && sv.aggiornaTotali) sv.aggiornaTotali();
     for (const { def, blocco } of controlli) {
       blocco.hidden = !visibile(def, n => v[n] ?? "");
@@ -83,6 +84,10 @@ export function mostra(box) {
     if (gr.startsWith("5.")) box.appendChild(sezione("Professionisti e ruoli", sezioneProfessionisti()));
   }
   if (!gruppi.some(x => x.startsWith("5."))) box.appendChild(sezione("Professionisti e ruoli", sezioneProfessionisti()));
+  const allegati = sezioneAllegati();
+  const secAllegati = sezione("Allegati al contratto", allegati);
+  secAllegati.addEventListener("toggle", () => { if (secAllegati.open) allegati.ridisegna(); });   // il testo segue la scheda
+  box.appendChild(secAllegati);
 
   box.appendChild(h("p", { class: "spiega" }, "I dati si salvano da soli nel documento e su questo computer. Ricordati di salvare il file in Word."));
   box.appendChild(h("button", { class: "primario", onclick: async e => { e.target.disabled = true; try { await salva(); messaggio("Scheda salvata nel documento.", "ok"); } finally { e.target.disabled = false; } } }, "Salva ora"));

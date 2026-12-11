@@ -5,11 +5,12 @@ import * as L from "./lettere.js";
 import * as Genere from "./genere.js";
 import * as Osp from "./osp.js";
 import { importoVoce, attoGet, dataAtto } from "./appalto.js";
+import * as Allegati from "./allegati.js";
 
 const imp = F.importo;
 
 // valori della scheda (oggetto nome -> testo) con i campi calcolati
-export function scheda(campi, atti = [], voci = []) {
+export function scheda(campi, atti = [], voci = [], allegati = null) {
   const v = { ...campi };
   const g = n => (v[n] ?? "").toString().trim();
 
@@ -103,6 +104,7 @@ export function scheda(campi, atti = [], voci = []) {
   v.App_LR_nato = Genere.femminile(g("App_LR_genere"), "", g("App_LR_nome")) ? "nata" : "nato";
   v.Committente_estesa = committenteEsteso(g, condominio);
   clausoleContratto(v, g, conCse);
+  v.Allegati_elenco = Allegati.elencoDocumento(allegati, g);
 
   // Dagli atti: consegna, sospensioni, ultimazione
   atti = atti || [];

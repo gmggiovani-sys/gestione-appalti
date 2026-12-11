@@ -9,7 +9,7 @@ import * as Doc from "../office/documento.js";
 // valori per i documenti: scheda calcolata e, per un atto, i suoi dati
 export function valoriPer(a, atto) {
   P.applica(a);
-  const v = Object.assign(campiVuoti(), Calcoli.scheda(A.valori(a), a.Atti, a.Voci));
+  const v = Object.assign(campiVuoti(), Calcoli.scheda(A.valori(a), a.Atti, a.Voci, a.Allegati));
   if (atto) for (const d of atto.Dati) v[d.Nome] = d.Testo ?? "";
   return v;
 }

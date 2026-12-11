@@ -130,3 +130,10 @@ details.voce > .campi { padding: 0 8px 8px; }
 .dialogo-testo p { margin: 0 0 8px; }
 .dialogo-pulsanti { display: flex; gap: 6px; justify-content: flex-end; margin-top: 10px; }
 .dialogo-pulsanti button.primario { width: auto; margin: 0; }
+
+/* allegati al contratto */
+.allegati .allegato { border: 1px solid var(--bordo); border-radius: 4px; padding: 6px 8px; margin: 6px 0; }
+.allegati .allegato.escluso { opacity: .65; }
+.allegati .allegato textarea { width: 100%; box-sizing: border-box; margin: 4px 0; }
+.allegati .allegato textarea.predefinito { color: #555; }
+.allegati .spunta { display: flex; gap: 6px; align-items: center; font-weight: 600; }
