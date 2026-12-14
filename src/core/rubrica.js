@@ -13,6 +13,13 @@ export const TIPI = [
   { Codice: "Impresa", Nome: "Impresa", Gruppo: "2. Appaltatore", CampoNome: "App_ragione_sociale",
     Campi: ["App_ragione_sociale", "App_sede", "App_CF_PIVA", "App_CCIAA", "App_REA_numero", "App_LR_nome", "App_LR_genere",
       "App_LR_luogo_nascita", "App_LR_data_nascita", "App_patente_numero", "App_CCNL", "App_IBAN", "App_PEC", "App_tecnico_cantiere"] },
+  // enti e amministrazioni, da riproporre negli altri appalti
+  { Codice: "Ente suolo pubblico", Nome: "Ente per il suolo pubblico", Gruppo: "6. Enti e amministrazioni", CampoNome: "Ente_OSP_nome",
+    Campi: ["Ente_OSP_nome", "Ente_OSP_comune", "Ente_OSP_ufficio", "Ente_OSP_indirizzo", "Ente_OSP_PEC", "Ente_OSP_tel"] },
+  { Codice: "Ente edilizia", Nome: "Ufficio per l'edilizia", Gruppo: "6. Enti e amministrazioni", CampoNome: "Ente_SUE_nome",
+    Campi: ["Ente_SUE_nome", "Ente_SUE_indirizzo", "Ente_SUE_PEC"] },
+  { Codice: "ASL", Nome: "Azienda sanitaria", Gruppo: "6. Enti e amministrazioni", CampoNome: "Ente_ASL_nome", Campi: ["Ente_ASL_nome", "Ente_ASL_PEC"] },
+  { Codice: "Ispettorato", Nome: "Ispettorato del lavoro", Gruppo: "6. Enti e amministrazioni", CampoNome: "Ente_ITL_nome", Campi: ["Ente_ITL_nome", "Ente_ITL_PEC"] },
 ];
 export const PROFESSIONISTA = "Professionista";
 

@@ -104,6 +104,7 @@ export function scheda(campi, atti = [], voci = [], allegati = null) {
   v.App_LR_nato = Genere.femminile(g("App_LR_genere"), "", g("App_LR_nome")) ? "nata" : "nato";
   v.Committente_estesa = committenteEsteso(g, condominio);
   clausoleContratto(v, g, conCse);
+  enti(v, g);
   v.Allegati_elenco = Allegati.elencoDocumento(allegati, g);
 
   // Dagli atti: consegna, sospensioni, ultimazione
@@ -117,6 +118,24 @@ export function scheda(campi, atti = [], voci = [], allegati = null) {
   const t = termine(v, sosp);
   v.Termine_ultimazione = t ? F.data(t) : "";
   return v;
+}
+
+// Enti e amministrazioni: intestazione della relazione OSP, notifica preliminare nel verbale di consegna
+function enti(v, g) {
+  const righe = [];
+  if (g("Ente_OSP_nome")) righe.push(g("Ente_OSP_nome").toLocaleUpperCase("it-IT"));
+  if (g("Ente_OSP_comune")) righe.push(g("Ente_OSP_comune"));
+  righe.push(...g("Ente_OSP_ufficio").replace(/\r/g, "").split("\n").map(x => x.trim()).filter(Boolean));
+  if (g("Ente_OSP_indirizzo")) righe.push(g("Ente_OSP_indirizzo"));
+  if (g("Ente_OSP_PEC")) righe.push("PEC " + g("Ente_OSP_PEC"));
+  if (g("Ente_OSP_tel")) righe.push("Telefono " + g("Ente_OSP_tel"));
+  v.Ente_OSP_intestazione = righe.join("\n");
+  if (g("Notifica_data") && v.Sicurezza_POS != null) {
+    const d = [g("Ente_ASL_nome"), g("Ente_ITL_nome")].filter(Boolean);
+    v.Sicurezza_POS = v.Sicurezza_POS.replace(/;+$/, "") + "; la notifica preliminare (art. 99 D.Lgs. 81/2008) è stata trasmessa il " + g("Notifica_data") +
+      (g("Notifica_protocollo") ? " (" + g("Notifica_protocollo") + ")" : "") + (d.length ? " (destinatari: " + d.join(" e ") + ")" : "") +
+      " e copia ne è affissa in cantiere;";
+  }
 }
 
 // Testi del contratto che dipendono dalle scelte della scheda (allineamento al contratto tipo della Camera di Commercio)

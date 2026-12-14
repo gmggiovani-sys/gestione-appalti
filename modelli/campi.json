@@ -396,6 +396,16 @@
   "Tipo": "calcolato"
  },
  {
+  "Doc": "atti",
+  "Etichetta": "Relazione OSP: intestazione con l'ente destinatario",
+  "Gruppo": "0. Testi calcolati",
+  "Mostra": "",
+  "Nome": "Ente_OSP_intestazione",
+  "Nota": "",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
   "Doc": "con,cap",
   "Etichetta": "Contratto art. 20 e Capitolato II.11: elenco degli allegati",
   "Gruppo": "0. Testi calcolati",
@@ -668,6 +678,166 @@
   "Nota": "",
   "Opzioni": [],
   "Tipo": "data"
+ },
+ {
+  "Doc": "atti",
+  "Etichetta": "Suolo pubblico: ente (es. Municipio XV)",
+  "Gruppo": "6. Enti e amministrazioni",
+  "Mostra": "",
+  "Nome": "Ente_OSP_nome",
+  "Nota": "Destinatario della relazione asseverata per l'occupazione di suolo pubblico: compare nell'intestazione",
+  "Opzioni": [],
+  "Tipo": "testo"
+ },
+ {
+  "Doc": "atti",
+  "Etichetta": "Suolo pubblico: amministrazione (es. Comune di Roma)",
+  "Gruppo": "6. Enti e amministrazioni",
+  "Mostra": "",
+  "Nome": "Ente_OSP_comune",
+  "Nota": "",
+  "Opzioni": [],
+  "Tipo": "testo"
+ },
+ {
+  "Doc": "atti",
+  "Etichetta": "Suolo pubblico: ufficio",
+  "Gruppo": "6. Enti e amministrazioni",
+  "Mostra": "",
+  "Nome": "Ente_OSP_ufficio",
+  "Nota": "Una riga per voce, es. \"Direzione tecnica\" e \"Servizio Urbanistica e Edilizia Privata\"",
+  "Opzioni": [],
+  "Tipo": "testo_lungo"
+ },
+ {
+  "Doc": "atti",
+  "Etichetta": "Suolo pubblico: indirizzo",
+  "Gruppo": "6. Enti e amministrazioni",
+  "Mostra": "",
+  "Nome": "Ente_OSP_indirizzo",
+  "Nota": "es. Via Flaminia, 872 – 00191 Roma",
+  "Opzioni": [],
+  "Tipo": "testo"
+ },
+ {
+  "Doc": "atti",
+  "Etichetta": "Suolo pubblico: PEC",
+  "Gruppo": "6. Enti e amministrazioni",
+  "Mostra": "",
+  "Nome": "Ente_OSP_PEC",
+  "Nota": "",
+  "Opzioni": [],
+  "Tipo": "testo"
+ },
+ {
+  "Doc": "atti",
+  "Etichetta": "Suolo pubblico: telefono",
+  "Gruppo": "6. Enti e amministrazioni",
+  "Mostra": "",
+  "Nome": "Ente_OSP_tel",
+  "Nota": "",
+  "Opzioni": [],
+  "Tipo": "testo"
+ },
+ {
+  "Doc": "atti",
+  "Etichetta": "Edilizia (titolo edilizio): sportello o ufficio",
+  "Gruppo": "6. Enti e amministrazioni",
+  "Mostra": "",
+  "Nome": "Ente_SUE_nome",
+  "Nota": "es. SUET – Municipio XV",
+  "Opzioni": [],
+  "Tipo": "testo"
+ },
+ {
+  "Doc": "atti",
+  "Etichetta": "Edilizia: indirizzo",
+  "Gruppo": "6. Enti e amministrazioni",
+  "Mostra": "",
+  "Nome": "Ente_SUE_indirizzo",
+  "Nota": "",
+  "Opzioni": [],
+  "Tipo": "testo"
+ },
+ {
+  "Doc": "atti",
+  "Etichetta": "Edilizia: PEC",
+  "Gruppo": "6. Enti e amministrazioni",
+  "Mostra": "",
+  "Nome": "Ente_SUE_PEC",
+  "Nota": "",
+  "Opzioni": [],
+  "Tipo": "testo"
+ },
+ {
+  "Doc": "atti",
+  "Etichetta": "Notifica preliminare: data di trasmissione",
+  "Gruppo": "6. Enti e amministrazioni",
+  "Mostra": "",
+  "Nome": "Notifica_data",
+  "Nota": "Art. 99 D.Lgs. 81/2008: dovuta con più imprese, anche non contemporanee, o oltre 200 uomini-giorno",
+  "Opzioni": [],
+  "Tipo": "data"
+ },
+ {
+  "Doc": "atti",
+  "Etichetta": "Notifica preliminare: protocollo / codice",
+  "Gruppo": "6. Enti e amministrazioni",
+  "Mostra": "",
+  "Nome": "Notifica_protocollo",
+  "Nota": "",
+  "Opzioni": [],
+  "Tipo": "testo"
+ },
+ {
+  "Doc": "atti",
+  "Etichetta": "Notifica: Azienda sanitaria (ASL)",
+  "Gruppo": "6. Enti e amministrazioni",
+  "Mostra": "",
+  "Nome": "Ente_ASL_nome",
+  "Nota": "es. ASL Roma 1 – SPRESAL",
+  "Opzioni": [],
+  "Tipo": "testo"
+ },
+ {
+  "Doc": "atti",
+  "Etichetta": "Notifica: PEC dell'ASL",
+  "Gruppo": "6. Enti e amministrazioni",
+  "Mostra": "",
+  "Nome": "Ente_ASL_PEC",
+  "Nota": "",
+  "Opzioni": [],
+  "Tipo": "testo"
+ },
+ {
+  "Doc": "atti",
+  "Etichetta": "Notifica: Ispettorato territoriale del lavoro",
+  "Gruppo": "6. Enti e amministrazioni",
+  "Mostra": "",
+  "Nome": "Ente_ITL_nome",
+  "Nota": "es. ITL Roma",
+  "Opzioni": [],
+  "Tipo": "testo"
+ },
+ {
+  "Doc": "atti",
+  "Etichetta": "Notifica: PEC dell'Ispettorato",
+  "Gruppo": "6. Enti e amministrazioni",
+  "Mostra": "",
+  "Nome": "Ente_ITL_PEC",
+  "Nota": "",
+  "Opzioni": [],
+  "Tipo": "testo"
+ },
+ {
+  "Doc": "atti",
+  "Etichetta": "Altri enti coinvolti (Soprintendenza, Polizia locale, gestori dei servizi…)",
+  "Gruppo": "6. Enti e amministrazioni",
+  "Mostra": "",
+  "Nome": "Enti_altri",
+  "Nota": "Uno per riga, con indirizzo e PEC",
+  "Opzioni": [],
+  "Tipo": "testo_lungo"
  },
  {
   "Doc": "con,cap",

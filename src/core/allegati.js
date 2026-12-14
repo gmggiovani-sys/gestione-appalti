@@ -38,7 +38,8 @@ export function testoStandard(codice, g) {
     case "IDO": return "la documentazione di idoneità tecnico-professionale dell'Appaltatore di cui all'art. I.4, punto 5), del Capitolato " +
                        "(visura camerale, DURC, patente a crediti o attestazione SOA, dichiarazione dell'organico medio annuo e del contratto collettivo applicato)";
     case "RCT": return "copia della polizza di responsabilità civile verso terzi e verso prestatori d'opera (R.C.T./R.C.O.) dell'Appaltatore";
-    case "NOT": return "copia della notifica preliminare di cui all'art. 99 del D.Lgs. 81/2008";
+    case "NOT": return "copia della notifica preliminare di cui all'art. 99 del D.Lgs. 81/2008" +
+      (g("Notifica_data") ? ", trasmessa il " + g("Notifica_data") + (g("Notifica_protocollo") ? " (" + g("Notifica_protocollo") + ")" : "") : "");
   }
   return "";
 }
@@ -87,6 +88,7 @@ export function controlla(salvati, g) {
   if (!incluso("PRG")) segnala("PRG", "Non allegato: il Capitolato (art. I.3) chiede il programma prima dell'inizio dei lavori");
   if (!incluso("SIC")) segnala("SIC", "Non allegati: il contratto (art. 8) richiede il POS" + ((g("CSE_nome") || "").trim() ? " e il PSC" : ""));
   if (!incluso("IDO")) segnala("IDO", "Non allegata: la consegna dei lavori (art. 5) è subordinata a questi documenti (art. I.4, punto 5, del Capitolato)");
+  if ((g("Notifica_data") || "").trim() && !incluso("NOT")) segnala("NOT", "Non allegata, ma nella scheda (Enti e amministrazioni) è indicata la data di trasmissione");
   for (const x of l) if (x.Incluso && libero(x) && !(x.Testo || "").trim()) r.push({ voce: "Allegato libero", nota: "Voce senza testo: scriverlo o toglierla" });
   return r;
 }
