@@ -59,6 +59,8 @@ export function dimenticaLocale(id) {
 
 export const rubrica = () => Rubrica.normalizza(memLeggi("rubrica", []));
 export const salvaRubrica = r => memScrivi("rubrica", r);
+export const testiTipo = () => (memLeggi("testi", []) || []).filter(x => x && x.Campo);
+export const salvaTestiTipo = l => memScrivi("testi", l);
 export const vociTipoLocali = () => memLeggi("vociTipo", []);
 export const salvaVociTipoLocali = v => memScrivi("vociTipo", v);
 export const preferenza = (k, def) => memLeggi("pref." + k, def);

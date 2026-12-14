@@ -1,6 +1,7 @@
 // Nuovo atto (ordine di servizio, verbali, SAL, certificati, relazione OSP) e modifica di un atto registrato.
 import { h, svuota, messaggio, conferma, prova } from "./dom.js";
 import { campo } from "./campi.js";
+import { barraTesti, predefinito } from "./testi.js";
 import { stato, defAtto, salva } from "./stato.js";
 import * as A from "../core/appalto.js";
 import * as F from "../core/formati.js";
@@ -48,6 +49,8 @@ export function mostra(box, opz = {}) {
       for (const d of r.domande) if (!await conferma(d, "Continua", "Annulla")) { area.appendChild(h("p", { class: "spiega" }, "Creazione annullata.")); return; }
       numero = r.numero;
       dati = R.datiProposti(a, def);
+      // testi salvati come predefiniti (comuni a tutti gli appalti) al posto di quelli proposti
+      for (const c of def.Campi) if (c.Tipo === "testo_lungo") { const t = predefinito(c.Nome); if (t) dati[c.Nome] = t; }
       precedenti = a.Atti;
     }
     form(def, numero, dati, precedenti);
@@ -74,6 +77,8 @@ export function mostra(box, opz = {}) {
       const blocco = campo(d, dati[d.Nome], v => { dati[d.Nome] = v; ricalcola(); });
       controlli.push({ d, blocco });
       corpo.appendChild(blocco);
+      if (d.Tipo === "testo_lungo")
+        corpo.appendChild(barraTesti(blocco.input, d.Nome, d.Etichetta || d.Nome, v => { blocco.input.value = v; dati[d.Nome] = v; ricalcola(); }));
     }
     area.appendChild(corpo);
     let fasi = null;

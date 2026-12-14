@@ -2,6 +2,7 @@
 import { h, svuota, messaggio, conferma, prova, scarica, leggiFile, chiedi } from "./dom.js";
 import { rubrica, salvaRubrica } from "./stato.js";
 import * as Rubrica from "../core/rubrica.js";
+import { barraArchivioTesti } from "./testi.js";
 
 export function mostra(box) {
   svuota(box);
@@ -42,4 +43,8 @@ export function mostra(box) {
       messaggio("Rubrica importata: " + nuovi.length + " soggetti (" + aggiunti + " nuovi).", "ok");
       mostra(box);
     }) }, "Importa rubrica.json")));
+  box.appendChild(h("h3", {}, "Testi salvati"));
+  box.appendChild(h("p", { class: "spiega" }, "Testi ricorrenti salvati dagli atti con \"Salva come testo tipo\" (per esempio le prime indicazioni di sicurezza della relazione OSP). " +
+    "Stanno su questo computer: testi.json è lo stesso file della versione Windows, nella cartella degli appalti."));
+  box.appendChild(barraArchivioTesti());
 }
