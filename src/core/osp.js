@@ -82,6 +82,7 @@ export function calcola(d) {
   d.OSP_totale_mq = d.OSP_mq_max;
   const tot = fasi.reduce((s, f) => s + mqGiorniFase(f), 0);
   d.OSP_mq_giorni = importo(tot);
+  d.OSP_mq_tabella = superficieFasi(fasi);
   const t = provaImporto(d.OSP_tariffa || "");
   d.OSP_canone = t && t > 0 ? importo(r2(tot * t)) : "";
   d.OSP_fasi = fasi.length <= 1
@@ -89,10 +90,17 @@ export function calcola(d) {
     : "L'occupazione si svolge in " + fasi.length + " fasi successive, con superfici e durate diverse, come riportato nella tabella seguente.";
 }
 
+// superficie nella riga "Occupazione complessiva": uguale in tutte le fasi, oppure "da … a …"
+function superficieFasi(fasi) {
+  if (!fasi.length) return "";
+  const mq = fasi.map(mqFase), min = Math.min(...mq), max = Math.max(...mq);
+  return min === max ? importo(max) : "da " + importo(min) + " a " + importo(max);
+}
+
 export function riepilogo(d) {
   const fasi = leggi(d);
   const g = k => d[k] || "";
   let s = (g("OSP_luogo") ? g("OSP_luogo") + ", " : "") + "dal " + g("OSP_dal") + " al " + g("OSP_al");
-  s += fasi.length > 1 ? ", " + fasi.length + " fasi, max " + g("OSP_mq_max") + " mq" : ", " + g("OSP_totale_mq") + " mq";
+  s += fasi.length > 1 ? ", " + fasi.length + " fasi, " + superficieFasi(fasi) + " mq" : ", " + g("OSP_totale_mq") + " mq";
   return s;
 }

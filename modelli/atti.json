@@ -602,6 +602,15 @@
    },
    {
     "Doc": "atti",
+    "Etichetta": "Superficie per fase (uguale, oppure da … a …)",
+    "Gruppo": "Atto",
+    "Nome": "OSP_mq_tabella",
+    "Nota": "",
+    "Opzioni": [],
+    "Tipo": "calcolato"
+   },
+   {
+    "Doc": "atti",
     "Etichetta": "Totale mq x giorni",
     "Gruppo": "Atto",
     "Nome": "OSP_mq_giorni",
