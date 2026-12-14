@@ -397,10 +397,20 @@
  },
  {
   "Doc": "atti",
-  "Etichetta": "Relazione OSP: intestazione con l'ente destinatario",
+  "Etichetta": "Relazione OSP, intestazione: ente e amministrazione",
   "Gruppo": "0. Testi calcolati",
   "Mostra": "",
-  "Nome": "Ente_OSP_intestazione",
+  "Nome": "Ente_OSP_capo",
+  "Nota": "",
+  "Opzioni": [],
+  "Tipo": "calcolato"
+ },
+ {
+  "Doc": "atti",
+  "Etichetta": "Relazione OSP, intestazione: ufficio e recapiti",
+  "Gruppo": "0. Testi calcolati",
+  "Mostra": "",
+  "Nome": "Ente_OSP_recapiti",
   "Nota": "",
   "Opzioni": [],
   "Tipo": "calcolato"

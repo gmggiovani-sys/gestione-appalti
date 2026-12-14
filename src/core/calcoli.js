@@ -122,14 +122,17 @@ export function scheda(campi, atti = [], voci = [], allegati = null) {
 
 // Enti e amministrazioni: intestazione della relazione OSP, notifica preliminare nel verbale di consegna
 function enti(v, g) {
+  // intestazione in due blocchi: ente e amministrazione (in grassetto), poi ufficio e recapiti
+  const capo = [];
+  if (g("Ente_OSP_nome")) capo.push(g("Ente_OSP_nome").toLocaleUpperCase("it-IT"));
+  if (g("Ente_OSP_comune")) capo.push(g("Ente_OSP_comune"));
+  v.Ente_OSP_capo = capo.join("\n");
   const righe = [];
-  if (g("Ente_OSP_nome")) righe.push(g("Ente_OSP_nome").toLocaleUpperCase("it-IT"));
-  if (g("Ente_OSP_comune")) righe.push(g("Ente_OSP_comune"));
   righe.push(...g("Ente_OSP_ufficio").replace(/\r/g, "").split("\n").map(x => x.trim()).filter(Boolean));
   if (g("Ente_OSP_indirizzo")) righe.push(g("Ente_OSP_indirizzo"));
   if (g("Ente_OSP_PEC")) righe.push("PEC " + g("Ente_OSP_PEC"));
   if (g("Ente_OSP_tel")) righe.push("Telefono " + g("Ente_OSP_tel"));
-  v.Ente_OSP_intestazione = righe.join("\n");
+  v.Ente_OSP_recapiti = righe.join("\n");
   if (g("Notifica_data") && v.Sicurezza_POS != null) {
     const d = [g("Ente_ASL_nome"), g("Ente_ITL_nome")].filter(Boolean);
     v.Sicurezza_POS = v.Sicurezza_POS.replace(/;+$/, "") + "; la notifica preliminare (art. 99 D.Lgs. 81/2008) è stata trasmessa il " + g("Notifica_data") +
